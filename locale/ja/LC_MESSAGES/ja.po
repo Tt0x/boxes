@@ -1,0 +1,4106 @@
+# Japanese translations for PACKAGE package (via Claude Sonnet 5.5).
+# Copyright (C) 2026 THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-08-23 14:09+0200\n"
+"PO-Revision-Date: 2019-08-23 19:42+0200\n"
+"Last-Translator: Florian Festi <florian@festi.info>\n"
+"Language-Team: Deutsch\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. name of generator group
+#: boxes/generators/__init__.py
+msgid "Box"
+msgstr "箱"
+
+#. title of group Box
+#: boxes/generators/__init__.py
+msgid "Boxes"
+msgstr "箱"
+
+#. name of generator group
+#: boxes/generators/__init__.py
+msgid "FlexBox"
+msgstr "フレックスボックス"
+
+#. title of group FlexBox
+#: boxes/generators/__init__.py
+msgid "Boxes with flex"
+msgstr "曲げ加工(フレックス)を使った箱"
+
+#. name of generator group
+#: boxes/generators/__init__.py
+msgid "Tray"
+msgstr "トレイ"
+
+#. title of group Tray
+#: boxes/generators/__init__.py
+msgid "Trays and Drawer Inserts"
+msgstr "トレイと引き出しの仕切り"
+
+#. name of generator group
+#: boxes/generators/__init__.py
+msgid "Shelf"
+msgstr "棚"
+
+#. title of group Shelf
+#: boxes/generators/__init__.py
+msgid "Shelves"
+msgstr "棚"
+
+#. name of generator group
+#: boxes/generators/__init__.py
+msgid "SlatWall"
+msgstr "スラットウォール"
+
+#. name of generator group
+#: boxes/generators/__init__.py
+msgid "Part"
+msgstr "パーツ"
+
+#. title of group Part
+#: boxes/generators/__init__.py
+msgid "Parts and Samples"
+msgstr "パーツとサンプル"
+
+#. name of generator group
+#: boxes/generators/__init__.py
+msgid "Misc"
+msgstr "その他"
+
+#. name of generator group
+#: boxes/generators/__init__.py
+msgid "Unstable"
+msgstr "試験的"
+
+#. description of group Unstable
+#: boxes/generators/__init__.py
+msgid "Generators are still untested or need manual adjustment to be useful."
+msgstr "ジェネレーターはまだ未検証のものや、実用にするには手動での調整が必要なものです。"
+
+msgid "DefaultParams Settings"
+msgstr "既定パラメーターの設定"
+
+#. parameter name
+msgid "x"
+msgstr "x"
+
+#. help for parameter x
+msgid "inner width in mm (unless outside selected)"
+msgstr "内寸の幅(mm)(外寸を選択した場合を除く)"
+
+#. parameter name
+msgid "y"
+msgstr "y"
+
+#. help for parameter y
+msgid "inner depth in mm (unless outside selected)"
+msgstr "内寸の奥行き(mm)(外寸を選択した場合を除く)"
+
+#. parameter name
+msgid "h"
+msgstr "h"
+
+#. help for parameter h
+msgid "inner height in mm (unless outside selected)"
+msgstr "内寸の高さ(mm)(外寸を選択した場合を除く)"
+
+#. parameter name
+msgid "hi"
+msgstr "hi"
+
+#. help for parameter hi
+msgid ""
+"inner height of inner walls in mm (unless outside selected)(leave to zero "
+"for same as outer walls)"
+msgstr "内壁の内寸高さ(mm)(外寸を選択した場合を除く)(外壁と同じ高さにする場合は0のままにしてください)"
+
+#. parameter name
+msgid "sx"
+msgstr "sx"
+
+
+#. help for parameter sx
+msgid "sections left to right in mm. See --sy for format"
+msgstr "左から右への区画の寸法(mm)。書式は --sy を参照"
+
+#. parameter name
+msgid "sy"
+msgstr "sy"
+
+#. help for parameter sy
+msgid ""
+"sections back to front in mm. Possible formats: overallwidth/numberof "
+"sections e.g. \"250/5\"; sectionwidth*numberofsections e.g. \"50*5\"; "
+"section widths separated by \":\" e.g. \"30:25.5:70"
+msgstr "奥から手前への区画の寸法(mm)。使用できる書式: 全体幅/区画数(例: \"250/5\")、区画幅*区画数(例: \"50*5\")、区画幅を \":\" で区切る(例: \"30:25.5:70\")"
+
+#. parameter name
+msgid "sh"
+msgstr "sh"
+
+#. help for parameter sh
+msgid "sections bottom to top in mm. See --sy for format"
+msgstr "下から上への区画の寸法(mm)。書式は --sy を参照"
+
+#. parameter name
+msgid "bottom_edge"
+msgstr "底面の縁"
+
+#. help for parameter bottom_edge
+msgid "edge type for bottom edge"
+msgstr "底面の縁の種類"
+
+#. possible choice for bottom_edge
+msgid "F"
+msgstr "F"
+
+#. possible choice for bottom_edge
+msgid "s"
+msgstr "s"
+
+#. possible choice for bottom_edge
+msgid "e"
+msgstr "e"
+
+#. parameter name
+msgid "top_edge"
+msgstr "上面の縁"
+
+#. help for parameter top_edge
+msgid "edge type for top edge"
+msgstr "上面の縁の種類"
+
+#. possible choice for top_edge
+msgid "f"
+msgstr "f"
+
+#. possible choice for top_edge
+msgid "c"
+msgstr "c"
+
+#. possible choice for top_edge
+msgid "E"
+msgstr "E"
+
+#. possible choice for top_edge
+msgid "S"
+msgstr "S"
+
+#. possible choice for top_edge
+msgid "i"
+msgstr "i"
+
+#. possible choice for top_edge
+msgid "k"
+msgstr "k"
+
+#. possible choice for top_edge
+msgid "v"
+msgstr "v"
+
+#. possible choice for top_edge
+msgid "L"
+msgstr "L"
+
+#. possible choice for top_edge
+msgid "t"
+msgstr "t"
+
+#. parameter name
+msgid "outside"
+msgstr "外寸"
+
+#. help for parameter outside
+msgid "treat sizes as outside measurements that include the walls"
+msgstr "寸法を、板厚を含む外寸として扱う"
+
+#. parameter name
+msgid "nema_mount"
+msgstr "NEMAマウント"
+
+#. help for parameter nema_mount
+msgid "nema size of motor"
+msgstr "モーターのNEMAサイズ"
+
+msgid "Default Settings"
+msgstr "基本設定"
+
+#. parameter name
+msgid "thickness"
+msgstr "板厚"
+
+#. help for parameter thickness
+msgid "thickness of the material"
+msgstr "材料の厚み(板厚)"
+
+#. parameter name
+msgid "format"
+msgstr "ファイル形式"
+
+#. help for parameter format
+msgid "format of resulting file"
+msgstr "出力ファイルの形式"
+
+#. possible choice for format
+msgid "ai"
+msgstr "ai"
+
+#. possible choice for format
+msgid "dxf"
+msgstr "dxf"
+
+#. possible choice for format
+msgid "gcode"
+msgstr "gcode"
+
+#. possible choice for format
+msgid "pdf"
+msgstr "pdf"
+
+#. possible choice for format
+msgid "plt"
+msgstr "plt"
+
+#. possible choice for format
+msgid "ps"
+msgstr "ps"
+
+#. possible choice for format
+msgid "svg"
+msgstr "svg"
+
+#. possible choice for format
+msgid "svg_Ponoko"
+msgstr "svg_Ponoko"
+
+#. parameter name
+msgid "tabs"
+msgstr "つなぎ(タブ)"
+
+#. help for parameter tabs
+msgid ""
+"width of tabs holding the parts in place in mm (not supported everywhere)"
+msgstr "パーツを固定しておくつなぎ(タブ)の幅(mm)(すべての環境では未対応)"
+
+#. parameter name
+msgid "debug"
+msgstr "デバッグ"
+
+#. help for parameter debug
+msgid "print surrounding boxes for some structures"
+msgstr "一部の構造で、周囲の枠を出力する"
+
+#. parameter name
+msgid "reference"
+msgstr "基準線"
+
+#. help for parameter reference
+msgid "print reference rectangle with given length (zero to disable)"
+msgstr "指定した長さの基準用の長方形を出力する(0で無効)"
+
+#. parameter name
+msgid "burn"
+msgstr "カーフ補正"
+
+#. help for parameter burn
+msgid "burn correction in mm (bigger values for tighter fit)"
+msgstr "レーザーの切り幅(カーフ)の補正値(mm)(値を大きくするとはめ合わせがきつくなる)"
+
+msgid "Settings for Finger Joints"
+msgstr "フィンガージョイントの設定"
+
+#. parameter name for FingerJoint
+msgid "angle"
+msgstr "角度"
+
+#. parameter name for FingerJoint
+msgid "surroundingspaces"
+msgstr "周囲の余白"
+
+#. help for parameter surroundingspaces
+msgid "maximum space at the start and end in multiple of normal spaces"
+msgstr "始点と終点の最大余白(通常の間隔の倍数)"
+
+#. parameter name for FingerJoint
+msgid "edge_width"
+msgstr "縁の幅"
+
+#. help for parameter edge_width
+msgid "space below holes of FingerHoleEdge"
+msgstr "FingerHoleEdgeの穴の下の余白"
+
+#. parameter name for FingerJoint
+msgid "finger"
+msgstr "フィンガー"
+
+#. help for parameter finger
+msgid "width of the fingers"
+msgstr "フィンガー(指状の突起)の幅"
+
+#. parameter name for FingerJoint
+msgid "play"
+msgstr "遊び"
+
+#. help for parameter play
+msgid "extra space to allow movement"
+msgstr "動きを許容するための余分な隙間"
+
+#. parameter name for FingerJoint
+msgid "space"
+msgstr "間隔"
+
+#. help for parameter space
+msgid "space between fingers"
+msgstr "フィンガー同士の間隔"
+
+#. parameter name for FingerJoint
+msgid "width"
+msgstr "幅"
+
+#. help for parameter width
+msgid "width of finger holes"
+msgstr "フィンガー穴(ほぞ穴)の幅"
+
+msgid "Settings for Stackable Edges"
+msgstr "スタッキング可能な縁の設定"
+
+#. help for parameter angle
+msgid "inside angle of the feet"
+msgstr "脚の内側の角度"
+
+#. parameter name for Stackable
+msgid "height"
+msgstr "高さ"
+
+#. help for parameter height
+msgid "height of the feet"
+msgstr "脚の高さ"
+
+#. parameter name for Stackable
+msgid "holedistance"
+msgstr "穴の距離"
+
+#. help for parameter holedistance
+msgid "distance from finger holes to bottom edge"
+msgstr "フィンガー穴から底面の縁までの距離"
+
+#. help for parameter width
+msgid "width of the feet"
+msgstr "脚の幅"
+
+msgid "Settings for Hinges and HingePins"
+msgstr "ヒンジとヒンジピンの設定"
+
+#. parameter name for Hinge
+msgid "grip_percentage"
+msgstr "グリップ率"
+
+#. parameter name for Hinge
+msgid "outset"
+msgstr "張り出し"
+
+#. help for parameter outset
+msgid "have lid overlap at the sides (similar to OutSetEdge)"
+msgstr "側面で蓋を張り出して重ねる(OutSetEdgeと同様)"
+
+#. parameter name for Hinge
+msgid "pinwidth"
+msgstr "ピン幅"
+
+#. help for parameter pinwidth
+msgid "set to lower value to get disks surrounding the pins"
+msgstr "小さい値にすると、ピンを囲む円盤状になる"
+
+#. parameter name for Hinge
+msgid "style"
+msgstr "スタイル"
+
+#. help for parameter style
+msgid "\"outset\" or \"flush\""
+msgstr "\"outset\" または \"flush\""
+
+#. possible choice for style
+msgid "flush"
+msgstr "flush"
+
+#. parameter name for Hinge
+msgid "axle"
+msgstr "軸"
+
+#. help for parameter axle
+msgid "diameter of the pin hole"
+msgstr "ピン穴の直径"
+
+#. parameter name for Hinge
+msgid "grip_length"
+msgstr "グリップ長さ"
+
+#. help for parameter grip_length
+msgid "fixed length of the grips on he lids"
+msgstr "蓋のグリップの固定長さ"
+
+#. parameter name for Hinge
+msgid "hingestrength"
+msgstr "ヒンジの強度"
+
+#. help for parameter hingestrength
+msgid "thickness of the arc holding the pin in place"
+msgstr "ピンを保持するアームの厚み"
+
+msgid "Settings for Slide-on Lids"
+msgstr "スライド式の蓋の設定"
+
+#. parameter name for Lid
+msgid "second_pin"
+msgstr "2本目のピン"
+
+#. parameter name for Lid
+msgid "spring"
+msgstr "ばね"
+
+#. possible choice for spring
+msgid "both"
+msgstr "両方"
+
+#. possible choice for spring
+msgid "none"
+msgstr "なし"
+
+#. possible choice for spring
+msgid "left"
+msgstr "左"
+
+#. possible choice for spring
+msgid "right"
+msgstr "右"
+
+msgid "Settings for Click-on Lids"
+msgstr "クリック式の蓋の設定"
+
+#. parameter name for Click
+msgid "bottom_radius"
+msgstr "底面の半径"
+
+#. parameter name for Click
+msgid "depth"
+msgstr "深さ"
+
+msgid "Settings for Flex"
+msgstr "フレックスの設定"
+
+#. parameter name for Flex
+msgid "stretch"
+msgstr "伸び"
+
+#. help for parameter stretch
+msgid "Hint of how much the flex part should be shortend"
+msgstr "フレックス部分をどれだけ短くするかの目安"
+
+#. parameter name for Flex
+msgid "connection"
+msgstr "接続部"
+
+#. help for parameter connection
+msgid "width of the gaps in the cuts"
+msgstr "切り込みの間のつなぎ(隙間)の幅"
+
+#. parameter name for Flex
+msgid "distance"
+msgstr "間隔"
+
+#. help for parameter distance
+msgid "width of the pattern perpendicular to the cuts"
+msgstr "切り込みと垂直方向のパターンの幅"
+
+#. name of box generator
+#: boxes/generators/alledges.py
+msgid "AllEdges"
+msgstr "AllEdges"
+
+#. description of AllEdges
+#: boxes/generators/alledges.py
+msgid "Showing all edge types"
+msgstr "すべての縁の種類を表示"
+
+msgid "AllEdges Settings"
+msgstr "AllEdgesの設定"
+
+#. name of box generator
+#: boxes/generators/angledbox.py
+msgid "AngledBox"
+msgstr "AngledBox"
+
+#. description of AngledBox
+#: boxes/generators/angledbox.py
+msgid "Box with both ends cornered"
+msgstr "両端に角度を付けた箱"
+
+msgid "AngledBox Settings"
+msgstr "AngledBoxの設定"
+
+#. parameter name
+#: boxes/generators/angledbox.py
+msgid "n"
+msgstr "n"
+
+#. help for parameter n
+#: boxes/generators/angledbox.py
+msgid "number of walls at one side (1+)"
+msgstr "片側の壁の数(1以上)"
+
+#. parameter name
+#: boxes/generators/angledbox.py
+msgid "top"
+msgstr "上面"
+
+#. help for parameter top
+#: boxes/generators/angledbox.py
+msgid "style of the top and lid"
+msgstr "上面と蓋のスタイル"
+
+#. possible choice for top
+#: boxes/generators/angledbox.py
+msgid "angled hole"
+msgstr "角度付きの穴"
+
+#. possible choice for top
+#: boxes/generators/angledbox.py
+msgid "angled lid"
+msgstr "角度付きの蓋"
+
+#. possible choice for top
+#: boxes/generators/angledbox.py
+msgid "angled lid2"
+msgstr "角度付きの蓋2"
+
+#. name of box generator
+#: boxes/generators/angledcutjig.py
+msgid "AngledCutJig"
+msgstr "AngledCutJig"
+
+#. description of AngledCutJig
+#: boxes/generators/angledcutjig.py
+msgid "Jig for making angled cuts in a laser cutter"
+msgstr "レーザーカッターで斜めにカットするための治具"
+
+msgid "AngledCutJig Settings"
+msgstr "AngledCutJigの設定"
+
+#. help for parameter angle
+#: boxes/generators/angledcutjig.py
+msgid "Angle of the cut"
+msgstr "カットの角度"
+
+#. name of box generator
+#: boxes/generators/arcade.py
+msgid "Arcade"
+msgstr "Arcade"
+
+#. description of Arcade
+#: boxes/generators/arcade.py
+msgid "Desktop Arcade Maschine"
+msgstr "卓上アーケードマシン"
+
+msgid "Arcade Settings"
+msgstr "Arcadeの設定"
+
+#. help for parameter width
+#: boxes/generators/arcade.py
+msgid "inner width of the console"
+msgstr "筐体の内寸幅"
+
+#. name of box generator
+#: boxes/generators/bintray.py
+msgid "BinTray"
+msgstr "BinTray"
+
+#. description of BinTray
+#: boxes/generators/bintray.py
+msgid "A Type tray variant to be used up right with sloped walls in front"
+msgstr "前面が傾斜壁になっている、立てて使うAタイプトレイの派生型"
+
+
+msgid "BinTray Settings"
+msgstr "BinTrayの設定"
+
+#. parameter name
+#: boxes/generators/bintray.py
+msgid "front"
+msgstr "前面"
+
+#. help for parameter front
+#: boxes/generators/bintray.py
+msgid "fraction of bin height covert with slope"
+msgstr "傾斜部分で覆う、ビンの高さの割合"
+
+#. name of box generator
+#: boxes/generators/cardbox.py
+msgid "CardBox"
+msgstr "CardBox"
+
+#. description of CardBox
+#: boxes/generators/cardbox.py
+msgid "Box for storage of playingcards"
+msgstr "トランプ(カード)を収納する箱"
+
+msgid "CardBox Settings"
+msgstr "CardBoxの設定"
+
+#. parameter name
+#: boxes/generators/cardbox.py
+msgid "cardwidth"
+msgstr "カード幅"
+
+#. help for parameter cardwidth
+#: boxes/generators/cardbox.py
+msgid "Width of the cards"
+msgstr "カードの幅"
+
+#. parameter name
+#: boxes/generators/cardbox.py
+msgid "cardheight"
+msgstr "カード高さ"
+
+#. help for parameter cardheight
+#: boxes/generators/cardbox.py
+msgid "Height of the cards"
+msgstr "カードの高さ"
+
+#. parameter name
+#: boxes/generators/cardbox.py
+msgid "num"
+msgstr "数"
+
+#. help for parameter num
+#: boxes/generators/cardbox.py
+msgid "number of compartments"
+msgstr "区画の数"
+
+#. name of box generator
+#: boxes/generators/castle.py
+msgid "Castle"
+msgstr "Castle"
+
+#. description of Castle
+#: boxes/generators/castle.py
+msgid "Castle tower with two walls"
+msgstr "2枚の壁を持つ城の塔"
+
+msgid "Castle Settings"
+msgstr "Castleの設定"
+
+#. name of box generator
+#: boxes/generators/closedbox.py
+msgid "ClosedBox"
+msgstr "ClosedBox"
+
+#. description of ClosedBox
+#: boxes/generators/closedbox.py
+msgid "Fully closed box"
+msgstr "完全に閉じた箱"
+
+msgid "ClosedBox Settings"
+msgstr "ClosedBoxの設定"
+
+#. name of box generator
+#: boxes/generators/concaveknob.py
+msgid "ConcaveKnob"
+msgstr "ConcaveKnob"
+
+#. description of ConcaveKnob
+#: boxes/generators/concaveknob.py
+msgid "Round knob serrated outside for better gripping"
+msgstr "滑りにくいよう外側をギザギザにした丸いつまみ"
+
+msgid "ConcaveKnob Settings"
+msgstr "ConcaveKnobの設定"
+
+#. parameter name
+#: boxes/generators/concaveknob.py
+msgid "diameter"
+msgstr "直径"
+
+#. help for parameter diameter
+#: boxes/generators/concaveknob.py
+msgid "Diameter of the knob (mm)"
+msgstr "つまみの直径(mm)"
+
+#. parameter name
+#: boxes/generators/concaveknob.py
+msgid "serrations"
+msgstr "ギザギザ"
+
+#. help for parameter serrations
+#: boxes/generators/concaveknob.py
+msgid "Number of serrations"
+msgstr "ギザギザの数"
+
+#. parameter name
+#: boxes/generators/concaveknob.py
+msgid "rounded"
+msgstr "丸め"
+
+#. help for parameter rounded
+#: boxes/generators/concaveknob.py
+msgid "Amount of circumference used for non convex parts"
+msgstr "凸形状でない部分に使う円周の割合"
+
+#. help for parameter angle
+#: boxes/generators/concaveknob.py
+msgid "Angle between convex and concave parts"
+msgstr "凸部と凹部の間の角度"
+
+#. parameter name
+#: boxes/generators/concaveknob.py
+msgid "bolthole"
+msgstr "ボルト穴"
+
+#. help for parameter bolthole
+#: boxes/generators/concaveknob.py
+msgid "Diameter of the bolt hole (mm)"
+msgstr "ボルト穴の直径(mm)"
+
+#. parameter name
+#: boxes/generators/concaveknob.py
+msgid "dhole"
+msgstr "Dカット穴"
+
+
+#. help for parameter dhole
+#: boxes/generators/concaveknob.py
+msgid "D-Flat in fraction of the diameter"
+msgstr "Dカット(平面部)の、直径に対する割合"
+
+#. parameter name
+#: boxes/generators/concaveknob.py
+msgid "hexhead"
+msgstr "六角頭"
+
+#. help for parameter hexhead
+#: boxes/generators/concaveknob.py
+msgid "Width of the hex bolt head (mm)"
+msgstr "六角ボルトの頭の幅(mm)"
+
+#. name of box generator
+#: boxes/generators/discrack.py
+msgid "DiscRack"
+msgstr "DiscRack"
+
+
+#. description of DiscRack
+#: boxes/generators/discrack.py
+msgid "A rack for storing disk-shaped objects vertically next to each other"
+msgstr "円盤状のものを縦に並べて収納するラック"
+
+msgid "DiscRack Settings"
+msgstr "DiscRackの設定"
+
+#. parameter name
+#: boxes/generators/discrack.py
+msgid "disc_diameter"
+msgstr "円盤の直径"
+
+#. help for parameter disc_diameter
+#: boxes/generators/discrack.py
+msgid "Disc diameter in mm"
+msgstr "円盤の直径(mm)"
+
+#. parameter name
+#: boxes/generators/discrack.py
+msgid "disc_thickness"
+msgstr "円盤の厚み"
+
+#. help for parameter disc_thickness
+#: boxes/generators/discrack.py
+msgid "Thickness of the discs in mm"
+msgstr "円盤の厚み(mm)"
+
+#. parameter name
+#: boxes/generators/discrack.py
+msgid "lower_factor"
+msgstr "下側の係数"
+
+#. help for parameter lower_factor
+#: boxes/generators/discrack.py
+msgid "Position of the lower rack grids along the radius"
+msgstr "半径方向における下側のラックグリッドの位置"
+
+#. parameter name
+#: boxes/generators/discrack.py
+msgid "rear_factor"
+msgstr "後側の係数"
+
+#. help for parameter rear_factor
+#: boxes/generators/discrack.py
+msgid "Position of the rear rack grids along the radius"
+msgstr "半径方向における後側のラックグリッドの位置"
+
+
+#. parameter name
+#: boxes/generators/discrack.py
+msgid "disc_outset"
+msgstr "円盤の余裕"
+
+#. help for parameter disc_outset
+#: boxes/generators/discrack.py
+msgid "Additional space kept between the disks and the outbox of the rack"
+msgstr "円盤とラックの外枠との間に確保する追加の隙間"
+
+
+#. help for parameter angle
+#: boxes/generators/discrack.py
+msgid "Backwards slant of the rack"
+msgstr "ラックの後ろへの傾き"
+
+
+#. name of box generator
+#: boxes/generators/display.py
+msgid "Display"
+msgstr "Display"
+
+#. description of Display
+#: boxes/generators/display.py
+msgid "Diplay for flyers or leaflets"
+msgstr "チラシやリーフレット用のディスプレイ"
+
+msgid "Display Settings"
+msgstr "Displayの設定"
+
+
+#. parameter name
+#: boxes/generators/display.py
+msgid "radius"
+msgstr "半径"
+
+#. help for parameter radius
+#: boxes/generators/display.py
+msgid "radius of the corners in mm"
+msgstr "角の半径(mm)"
+
+#. help for parameter angle
+#: boxes/generators/display.py
+msgid "greater zero for top wider as bottom"
+msgstr "0より大きくすると、上部が底部より広くなる"
+
+#. name of box generator
+#: boxes/generators/displaycase.py
+msgid "DisplayCase"
+msgstr "DisplayCase"
+
+
+#. description of DisplayCase
+#: boxes/generators/displaycase.py
+msgid ""
+"Fully closed box intended to be cut from transparent acrylics and to serve "
+"as a display case."
+msgstr "透明アクリルから切り出して、ショーケースとして使うことを想定した、完全に閉じた箱"
+
+
+msgid "DisplayCase Settings"
+msgstr "DisplayCaseの設定"
+
+
+#. parameter name
+#: boxes/generators/displaycase.py
+msgid "overhang"
+msgstr "オーバーハング"
+
+
+#. help for parameter overhang
+#: boxes/generators/displaycase.py
+msgid "overhang for joints in mm"
+msgstr "接合部のオーバーハング(mm)"
+
+#. name of box generator
+#: boxes/generators/displayshelf.py
+msgid "DisplayShelf"
+msgstr "DisplayShelf"
+
+
+#. description of DisplayShelf
+#: boxes/generators/displayshelf.py
+msgid "Shelf with forward slanted floors"
+msgstr "床板が前方に傾斜した棚"
+
+msgid "DisplayShelf Settings"
+msgstr "DisplayShelfの設定"
+
+
+#. help for parameter num
+#: boxes/generators/displayshelf.py
+msgid "number of shelves"
+msgstr "棚の数"
+
+
+#. help for parameter front
+#: boxes/generators/displayshelf.py
+msgid "height of front walls"
+msgstr "前壁の高さ"
+
+#. help for parameter angle
+#: boxes/generators/displayshelf.py
+msgid "angle of floors"
+msgstr "床板の角度"
+
+#. name of box generator
+#: boxes/generators/drillbox.py
+msgid "DrillBox"
+msgstr "DrillBox"
+
+#. description of DrillBox
+#: boxes/generators/drillbox.py
+msgid ""
+"Not yet parametrized box for drills from 1 to 12.5mm\n"
+"in 0.5mm steps, 3 holes each size"
+msgstr "パラメーター化されていない、1〜12.5mmのドリル用の箱\n0.5mm刻みで、各サイズ3穴"
+
+msgid "DrillBox Settings"
+msgstr "DrillBoxの設定"
+
+#. name of box generator
+#: boxes/generators/electronicsbox.py
+msgid "ElectronicsBox"
+msgstr "ElectronicsBox"
+
+#. description of ElectronicsBox
+#: boxes/generators/electronicsbox.py
+msgid "Closed box with screw on top and mounting holes"
+msgstr "上部をネジ止めする、取り付け穴付きの閉じた箱"
+
+msgid "ElectronicsBox Settings"
+msgstr "ElectronicsBoxの設定"
+
+#. parameter name
+#: boxes/generators/electronicsbox.py
+msgid "triangle"
+msgstr "三角形"
+
+#. help for parameter triangle
+#: boxes/generators/electronicsbox.py
+msgid "Sides of the triangles holding the lid in mm"
+msgstr "蓋を保持する三角形の辺の長さ(mm)"
+
+#. parameter name
+#: boxes/generators/electronicsbox.py
+msgid "d1"
+msgstr "d1"
+
+#. help for parameter d1
+#: boxes/generators/electronicsbox.py
+msgid "Diameter of the inner lid screw holes in mm"
+msgstr "蓋の内側ネジ穴の直径(mm)"
+
+#. parameter name
+#: boxes/generators/electronicsbox.py
+msgid "d2"
+msgstr "d2"
+
+#. help for parameter d2
+#: boxes/generators/electronicsbox.py
+msgid "Diameter of the lid screw holes in mm"
+msgstr "蓋のネジ穴の直径(mm)"
+
+#. parameter name
+#: boxes/generators/electronicsbox.py
+msgid "d3"
+msgstr "d3"
+
+#. help for parameter d3
+#: boxes/generators/electronicsbox.py
+msgid "Diameter of the mounting screw holes in mm"
+msgstr "取り付けネジ穴の直径(mm)"
+
+#. parameter name
+#: boxes/generators/electronicsbox.py
+msgid "outsidemounts"
+msgstr "外側の取り付け部"
+
+#. help for parameter outsidemounts
+#: boxes/generators/electronicsbox.py
+msgid "Add external mounting points"
+msgstr "外側に取り付けポイントを追加する"
+
+#. parameter name
+#: boxes/generators/electronicsbox.py
+msgid "holedist"
+msgstr "穴の距離"
+
+#. help for parameter holedist
+#: boxes/generators/electronicsbox.py
+msgid "Distance of the screw holes from the wall in mm"
+msgstr "壁からネジ穴までの距離(mm)"
+
+#. description of FlexBox
+#: boxes/generators/flexbox.py
+msgid "Box with living hinge and round corners"
+msgstr "リビングヒンジと丸い角を持つ箱"
+
+msgid "FlexBox Settings"
+msgstr "FlexBoxの設定"
+
+#. help for parameter radius
+#: boxes/generators/flexbox.py
+msgid "Radius of the latch in mm"
+msgstr "ラッチの半径(mm)"
+
+#. parameter name
+#: boxes/generators/flexbox.py
+msgid "latchsize"
+msgstr "ラッチのサイズ"
+
+#. name of box generator
+#: boxes/generators/fatballdispenser.py
+msgid "FatBallDispenser"
+msgstr "FatBallDispenser"
+
+#. description of FatBallDispenser
+#: boxes/generators/fatballdispenser.py
+msgid "Birdhouse for fat balls."
+msgstr "野鳥用の脂肪ボール(エサ団子)を入れる鳥小屋。"
+
+#. long description of FatBallDispenser in markdown
+#: boxes/generators/fatballdispenser.py
+msgid ""
+"\n"
+"### Description\n"
+"Fat balls are quite common to feed tits. Here you can build a dispenser that "
+"protects\n"
+"the fat balls from rain and snow. The design was tested using 4mm plywood "
+"for the\n"
+"main structural parts. For the spacer of the locking mechanism two layers of "
+"3mm\n"
+"plywood have been stacked. The poles were made from 8mm diameter beech rod "
+"and 19cm\n"
+"in length. Some basic consistency checks have been made for different "
+"numbers, but\n"
+"only the defaults have ever been built.\n"
+"\n"
+"The final dispenser consists of two parts which slide into each other. You "
+"can mount\n"
+"a hook to hang it into a tree. All edges that have angles different from 90 "
+"degrees (chamfers)\n"
+"have engraved guiding lines which indicate the angle. You have to sand the "
+"edge such\n"
+"that the pieces fit together.\n"
+"\n"
+"The top part (roof) consists of the the following elements for a N sided "
+"dispenser:\n"
+"\n"
+"  * The N sided roof bottom plate which supports the roof tiles. It has a "
+"central cut out\n"
+"    which is needed for assembly and on the bottom side an engraved line "
+"which indicates the\n"
+"    position of the mounting bracket.\n"
+"  * N triangles forming the roof. They also have a small arc at the tip "
+"(roof_hole_diameter)\n"
+"  which acts as a drilling guide if you want to mount a hook.\n"
+"  * The N sided roof support piece which has a central hole for the hook. It "
+"is been mounted\n"
+"  to the roof tiles through the hole in the roof bottom plate to support the "
+"roof\n"
+"  tiles and acts as a mounting plate for the hook.\n"
+"  * Spacer(s); in the reference builds 2 spacers using 3mm plywood have been "
+"used. The spacer\n"
+"  needs to be a bit thicker than the ceiling (see below). That's the "
+"smaller\n"
+"  \"U\" shaped part which is glued to the bottom side of the roof bottom "
+"plate.\n"
+"  * The bracket is also \"U\" shaped and a bit wider than the spacer. This "
+"is glued to the\n"
+"  bottom of the spacer and holds the cage (bottom part).\n"
+"\n"
+"The bottom part (cage) consists of the follwoing elements:\n"
+"\n"
+"  * The ceiling is N sided with the central refill hole and N smaller holes "
+"into which\n"
+"  the poles are fitted.\n"
+"  * The N sided floor part with finger joints for the balcony walls and "
+"holes for\n"
+"  the poles. A central hole to drain rain water can be added as well.\n"
+"  * N balcony walls surrounding the floor.\n"
+"  * N poles that join floor and ceiling (not part of the drawing)\n"
+"\n"
+"Other parts needed for assembly:\n"
+"\n"
+"  * Wooden rod (N times the length of the poles).\n"
+"  * A hook (e.g. M5x50mm)\n"
+"  * A washer to distribute the load of the hook to the support piece\n"
+"  * One or two nuts to secure the hook\n"
+"  * Optional, a pice of wire mesh\n"
+"\n"
+"Assembly:\n"
+"\n"
+"  * Sand all chamfers\n"
+"  * Glue balcony walls to the floor\n"
+"  * Glue pairs of roof tiles and use the roof bottom plate as a jig, Hot "
+"glue may be used to\n"
+"    tack the parts.\n"
+"  * Glue all roof tiles to form the roof\n"
+"  * Glue spacer(s) and the bracket into a stack\n"
+"  * Glue roof tiles to the roof bottom plate and attach the support piece\n"
+"  * Glue the stack to the roof bottom plate\n"
+"  * Cut the poles to length\n"
+"  * If you want to use multiple colors paint now, otherwise you also can "
+"paint later\n"
+"  * After painting you may need to get the paint out of the pole holes again "
+"using a drillbit\n"
+"  * Glue the poles into floor plate and ceiling\n"
+"  * Attach the hanger\n"
+"  * Attach the wire mesh\n"
+"    "
+msgstr "\n### 説明\n脂肪ボールはシジュウカラ類の餌としてよく使われています。ここでは、脂肪ボールを雨や雪から守るディスペンサーを作ることができます。主要な構造部分には4mm厚の合板を使って試作しました。ロック機構のスペーサーには3mm厚の合板を2枚重ねています。支柱には直径8mm・長さ19cmのブナ材の丸棒を使いました。いくつかの異なる数値については基本的な整合性チェックを行っていますが、実際に作ったのは初期設定の値のみです。\n\n完成したディスペンサーは、互いにはめ込んでスライドさせる2つのパーツで構成されます。木に吊るすためのフックを取り付けることもできます。90度以外の角度を持つ縁(面取り)には、角度を示す案内線が彫刻されています。パーツがぴったり合うよう、その縁をやすりで削ってください。\n\n上部(屋根)は、N角形のディスペンサーの場合、次の要素で構成されます。\n\n  * 屋根板を支えるN角形の屋根底板。組み立てに必要な中央の切り抜きがあり、下面には取り付け金具の位置を示す彫刻線があります。\n  * 屋根を形作るN枚の三角形。先端にも小さな円弧(roof_hole_diameter)があり、フックを取り付ける場合の下穴のガイドになります。\n  * フック用の中央穴を持つ、N角形の屋根支持パーツ。屋根底板の穴を通して屋根板に取り付け、屋根板を支えるとともにフックの取り付け板として働きます。\n  * スペーサー。基準の製作例では、3mm厚の合板を使ったスペーサー2枚を用いています。スペーサーは天井(下記参照)より少し厚くする必要があります。これは屋根底板の下面に接着する、小さい方の「U」字形のパーツです。\n  * ブラケットも「U」字形で、スペーサーより少し幅が広くなっています。スペーサーの下面に接着し、ケージ(下部)を保持します。\n\n下部(ケージ)は、次の要素で構成されます。\n\n  * 天井はN角形で、中央に補充用の穴があり、支柱をはめ込むN個の小さな穴があります。\n  * N角形の床パーツ。バルコニーの壁用のフィンガージョイントと支柱用の穴があります。雨水を抜くための中央の穴を追加することもできます。\n  * 床を囲むN枚のバルコニーの壁。\n  * 床と天井をつなぐN本の支柱(図面には含まれません)\n\n組み立てに必要なその他の部品:\n\n  * 木の丸棒(支柱の長さのN本分)。\n  * フック(例: M5x50mm)\n  * フックの荷重を支持パーツに分散させるワッシャー\n  * フックを固定するナット1〜2個\n  * 任意で、金網を少々\n\n組み立て:\n\n  * すべての面取りをやすりで仕上げる\n  * バルコニーの壁を床に接着する\n  * 屋根板を2枚ずつ接着する。屋根底板を治具として使い、ホットメルトで仮止めしてもよい\n  * すべての屋根板を接着して屋根を形作る\n  * スペーサーとブラケットを接着して重ねる\n  * 屋根板を屋根底板に接着し、支持パーツを取り付ける\n  * 重ねたものを屋根底板に接着する\n  * 支柱を必要な長さに切る\n  * 複数の色を使う場合は、ここで塗装する(後で塗装してもよい)\n  * 塗装後、支柱の穴に入り込んだ塗料をドリルの刃で取り除く必要がある場合があります\n  * 支柱を床板と天井に接着する\n  * ハンガーを取り付ける\n  * 金網を取り付ける\n"
+
+msgid "FatBallDispenser Settings"
+msgstr "FatBallDispenserの設定"
+
+#. parameter name
+#: boxes/generators/fatballdispenser.py
+msgid "sides"
+msgstr "辺の数"
+
+#. help for parameter sides
+#: boxes/generators/fatballdispenser.py
+msgid "The number of sides of the floor plan."
+msgstr "平面形状の辺の数。"
+
+#. parameter name
+#: boxes/generators/fatballdispenser.py
+msgid "pole_diameter"
+msgstr "支柱の直径"
+
+#. help for parameter pole_diameter
+#: boxes/generators/fatballdispenser.py
+msgid "The diameter of the poles."
+msgstr "支柱の直径。"
+
+#. parameter name
+#: boxes/generators/fatballdispenser.py
+msgid "ball_diameter"
+msgstr "ボールの直径"
+
+#. help for parameter ball_diameter
+#: boxes/generators/fatballdispenser.py
+msgid ""
+"The diameter of the fat balls. Give some extra mm to make it a loose fit"
+msgstr "脂肪ボールの直径。ゆるくはまるよう、数mmの余裕を加えてください"
+
+#. parameter name
+#: boxes/generators/fatballdispenser.py
+msgid "balcony_width"
+msgstr "バルコニーの幅"
+
+#. help for parameter balcony_width
+#: boxes/generators/fatballdispenser.py
+msgid "The width of the area outside of the poles."
+msgstr "支柱の外側の領域の幅。"
+
+#. parameter name
+#: boxes/generators/fatballdispenser.py
+msgid "balcony_height"
+msgstr "バルコニーの高さ"
+
+#. help for parameter balcony_height
+#: boxes/generators/fatballdispenser.py
+msgid "The height of the balcony in mm. Set to 0 if no walls are needed."
+msgstr "バルコニーの高さ(mm)。壁が不要な場合は0にしてください。"
+
+#. parameter name
+#: boxes/generators/fatballdispenser.py
+msgid "drain_hole_diameter"
+msgstr "水抜き穴の直径"
+
+#. help for parameter drain_hole_diameter
+#: boxes/generators/fatballdispenser.py
+msgid ""
+"The diameter of the hole of the floor (to drain rainwater)\n"
+"                    in mm. Set to 0 if you don't need it."
+msgstr "床の穴(雨水を抜くためのもの)の直径(mm)。不要な場合は0にしてください。"
+
+#. parameter name
+#: boxes/generators/fatballdispenser.py
+msgid "pole_clearance"
+msgstr "支柱のクリアランス"
+
+#. help for parameter pole_clearance
+#: boxes/generators/fatballdispenser.py
+msgid ""
+"The minimum distance between a pole and the central\n"
+"                    refill hole in the ceiling in mm."
+msgstr "支柱と天井中央の補充穴との最小距離(mm)。"
+
+#. parameter name
+#: boxes/generators/fatballdispenser.py
+msgid "slide_clearance"
+msgstr "スライドのクリアランス"
+
+#. help for parameter slide_clearance
+#: boxes/generators/fatballdispenser.py
+msgid ""
+"The gap between the parts that slide into each other\n"
+"                    in the locking mechanism in mm."
+msgstr "ロック機構で互いにスライドする部品の間の隙間(mm)。"
+
+#. parameter name
+#: boxes/generators/fatballdispenser.py
+msgid "spacer_width"
+msgstr "スペーサーの幅"
+
+#. help for parameter spacer_width
+#: boxes/generators/fatballdispenser.py
+msgid "The width of the spacer (part of the locking mechanism) in mm."
+msgstr "スペーサー(ロック機構の一部)の幅(mm)。"
+
+#. parameter name
+#: boxes/generators/fatballdispenser.py
+msgid "pole_clearance_factor"
+msgstr "支柱クリアランス係数"
+
+#. help for parameter pole_clearance_factor
+#: boxes/generators/fatballdispenser.py
+msgid ""
+"The fraction of the pole clearance which is being used for\n"
+"                    the locking mechanism."
+msgstr "支柱クリアランスのうち、ロック機構に使う割合。"
+
+#. parameter name
+#: boxes/generators/birdhouse.py
+msgid "roof_overhang"
+msgstr "屋根の張り出し"
+
+#. help for parameter roof_overhang
+#: boxes/generators/fatballdispenser.py
+msgid "Defines how much wider than the bottom floor the roof is."
+msgstr "屋根が底の床よりどれだけ広いかを指定します。"
+
+#. parameter name
+#: boxes/generators/fatballdispenser.py
+msgid "roof_height"
+msgstr "屋根の高さ"
+
+#. help for parameter roof_height
+#: boxes/generators/fatballdispenser.py
+msgid "The height of the roof in mm."
+msgstr "屋根の高さ(mm)。"
+
+#. parameter name
+#: boxes/generators/fatballdispenser.py
+msgid "roof_hole_diameter"
+msgstr "屋根の穴の直径"
+
+#. help for parameter roof_hole_diameter
+#: boxes/generators/fatballdispenser.py
+msgid ""
+"The diameter of the hole of the roof in mm.\n"
+"                    Set to 0 if you don't want to attach a hanger."
+msgstr "屋根の穴の直径(mm)。ハンガーを取り付けない場合は0にしてください。"
+
+#. parameter name
+#: boxes/generators/fatballdispenser.py
+msgid "roof_maintenance_clearance"
+msgstr "屋根のメンテナンスクリアランス"
+
+#. help for parameter roof_maintenance_clearance
+#: boxes/generators/fatballdispenser.py
+msgid ""
+"The distance from on bottom corner of the roof to the maintenance hole in mm."
+msgstr "屋根の下側の角からメンテナンス用の穴までの距離(mm)。"
+
+#. parameter name
+#: boxes/generators/fatballdispenser.py
+msgid "roof_support_fraction"
+msgstr "屋根支持部の割合"
+
+#. help for parameter roof_support_fraction
+#: boxes/generators/fatballdispenser.py
+msgid "The radius of the roof support part as a fraction of the roof radius."
+msgstr "屋根支持パーツの半径を、屋根の半径に対する割合で指定します。"
+
+#. help for parameter latchsize
+#: boxes/generators/flexbox.py
+msgid "size of latch in multiples of thickness"
+msgstr "ラッチのサイズ(板厚の倍数)"
+
+#. name of box generator
+#: boxes/generators/flexbox2.py
+msgid "FlexBox2"
+msgstr "FlexBox2"
+
+#. description of FlexBox2
+#: boxes/generators/flexbox2.py
+msgid "Box with living hinge and top corners rounded"
+msgstr "リビングヒンジを持ち、上側の角が丸い箱"
+
+msgid "FlexBox2 Settings"
+msgstr "FlexBox2の設定"
+
+#. help for parameter radius
+#: boxes/generators/flexbox2.py
+msgid "Radius of the corners in mm"
+msgstr "角の半径(mm)"
+
+#. name of box generator
+#: boxes/generators/flexbox3.py
+msgid "FlexBox3"
+msgstr "FlexBox3"
+
+#. description of FlexBox3
+#: boxes/generators/flexbox3.py
+msgid "Box with living hinge"
+msgstr "リビングヒンジを持つ箱"
+
+msgid "FlexBox3 Settings"
+msgstr "FlexBox3の設定"
+
+#. parameter name
+#: boxes/generators/flexbox3.py
+msgid "z"
+msgstr "z"
+
+#. help for parameter z
+#: boxes/generators/flexbox3.py
+msgid "height of the box"
+msgstr "箱の高さ"
+
+#. help for parameter h
+#: boxes/generators/flexbox3.py
+msgid "height of the lid"
+msgstr "蓋の高さ"
+
+#. help for parameter radius
+#: boxes/generators/flexbox3.py
+msgid "radius of the lids living hinge"
+msgstr "蓋のリビングヒンジの半径"
+
+#. help for parameter c
+#: boxes/generators/flexbox3.py
+msgid "clearance of the lid"
+msgstr "蓋のクリアランス"
+
+#. name of box generator
+#: boxes/generators/flexbox4.py
+msgid "FlexBox4"
+msgstr "FlexBox4"
+
+#. description of FlexBox4
+#: boxes/generators/flexbox4.py
+msgid "Box with living hinge and left corners rounded"
+msgstr "リビングヒンジを持ち、左側の角が丸い箱"
+
+msgid "FlexBox4 Settings"
+msgstr "FlexBox4の設定"
+
+#. name of box generator
+#: boxes/generators/flexbox5.py
+msgid "FlexBox5"
+msgstr "FlexBox5"
+
+msgid "FlexBox5 Settings"
+msgstr "FlexBox5の設定"
+
+#. parameter name
+#: boxes/generators/flexbox5.py
+msgid "top_diameter"
+msgstr "上部の直径"
+
+#. help for parameter top_diameter
+#: boxes/generators/flexbox5.py
+msgid "diameter at the top"
+msgstr "上部の直径"
+
+#. parameter name
+#: boxes/generators/flexbox5.py
+msgid "bottom_diameter"
+msgstr "底部の直径"
+
+#. help for parameter bottom_diameter
+#: boxes/generators/flexbox5.py
+msgid "diameter at the bottom"
+msgstr "底部の直径"
+
+#. name of box generator
+#: boxes/generators/flextest.py
+msgid "FlexTest"
+msgstr "FlexTest"
+
+#. description of FlexTest
+#: boxes/generators/flextest.py
+msgid "Piece for testing different flex settings"
+msgstr "さまざまなフレックス設定を試すためのテストピース"
+
+msgid "FlexTest Settings"
+msgstr "FlexTestの設定"
+
+#. name of box generator
+#: boxes/generators/flextest2.py
+msgid "FlexTest2"
+msgstr "FlexTest2"
+
+#. description of FlexTest2
+#: boxes/generators/flextest2.py
+msgid "Piece for testing 2D flex settings"
+msgstr "2Dフレックス設定を試すためのテストピース"
+
+msgid "FlexTest2 Settings"
+msgstr "FlexTest2の設定"
+
+#. parameter name
+#: boxes/generators/flextest2.py
+msgid "fw"
+msgstr "fw"
+
+#. help for parameter fw
+#: boxes/generators/flextest2.py
+msgid "distance of flex cuts in multiples of thickness"
+msgstr "フレックスの切り込み間隔(板厚の倍数)"
+
+#. name of box generator
+#: boxes/generators/folder.py
+msgid "Folder"
+msgstr "Folder"
+
+#. description of Folder
+#: boxes/generators/folder.py
+msgid "Book cover with flex for the spine"
+msgstr "背表紙部分がフレックスになっているブックカバー"
+
+msgid "Folder Settings"
+msgstr "Folderの設定"
+
+#. parameter name
+#: boxes/generators/folder.py
+msgid "r"
+msgstr "r"
+
+#. help for parameter r
+#: boxes/generators/folder.py
+msgid "radius of the corners"
+msgstr "角の半径"
+
+#. name of box generator
+#: boxes/generators/gear.py
+msgid "Gears"
+msgstr "Gears"
+
+msgid "Gears Settings"
+msgstr "Gearsの設定"
+
+#. parameter name
+#: boxes/generators/gear.py
+msgid "teeth1"
+msgstr "歯数1"
+
+#. help for parameter teeth1
+#: boxes/generators/gear.py
+msgid "number of teeth"
+msgstr "歯の数"
+
+#. parameter name
+#: boxes/generators/gear.py
+msgid "shaft1"
+msgstr "軸1"
+
+#. help for parameter shaft1
+#: boxes/generators/gear.py
+msgid "diameter of the shaft 1"
+msgstr "軸1の直径"
+
+#. parameter name
+#: boxes/generators/gear.py
+msgid "dpercentage1"
+msgstr "Dカット率1"
+
+#. help for parameter dpercentage1
+#: boxes/generators/gear.py
+msgid "percent of the D section of shaft 1 (100 for round shaft)"
+msgstr "軸1のDカット部の割合(%)(丸軸は100)"
+
+#. parameter name
+#: boxes/generators/gear.py
+msgid "teeth2"
+msgstr "歯数2"
+
+#. help for parameter teeth2
+#: boxes/generators/gear.py
+msgid "number of teeth in the other size of gears"
+msgstr "もう一方のギアの歯の数"
+
+#. parameter name
+#: boxes/generators/gear.py
+msgid "shaft2"
+msgstr "軸2"
+
+#. help for parameter shaft2
+#: boxes/generators/gear.py
+msgid "diameter of the shaft2 (zero for same as shaft 1)"
+msgstr "軸2の直径(軸1と同じにする場合は0)"
+
+#. parameter name
+#: boxes/generators/gear.py
+msgid "dpercentage2"
+msgstr "Dカット率2"
+
+#. help for parameter dpercentage2
+#: boxes/generators/gear.py
+msgid "percent of the D section of shaft 1 (0 for same as shaft 1)"
+msgstr "軸1のDカット部の割合(%)(軸1と同じにする場合は0)"
+
+#. parameter name
+#: boxes/generators/gear.py
+msgid "modulus"
+msgstr "モジュール"
+
+#. help for parameter modulus
+#: boxes/generators/gear.py
+msgid "width of teeth in mm"
+msgstr "歯の幅(mm)"
+
+#. parameter name
+#: boxes/generators/gear.py
+msgid "pressure_angle"
+msgstr "圧力角"
+
+#. help for parameter pressure_angle
+#: boxes/generators/gear.py
+msgid "angle of the teeth touching (in degrees)"
+msgstr "歯が接触する角度(度)"
+
+#. parameter name
+#: boxes/generators/gear.py
+msgid "profile_shift"
+msgstr "転位"
+
+#. help for parameter profile_shift
+#: boxes/generators/gear.py
+msgid "in percent of the modulus"
+msgstr "モジュールに対する割合(%)"
+
+#. name of box generator
+#: boxes/generators/gearbox.py
+msgid "GearBox"
+msgstr "GearBox"
+
+#. description of GearBox
+#: boxes/generators/gearbox.py
+msgid "Gearbox with multiple identical stages"
+msgstr "同一の段を複数持つギアボックス"
+
+msgid "GearBox Settings"
+msgstr "GearBoxの設定"
+
+#. help for parameter teeth1
+#: boxes/generators/gearbox.py
+msgid "number of teeth on ingoing shaft"
+msgstr "入力軸の歯数"
+
+#. help for parameter teeth2
+#: boxes/generators/gearbox.py
+msgid "number of teeth on outgoing shaft"
+msgstr "出力軸の歯数"
+
+#. help for parameter modulus
+#: boxes/generators/gearbox.py
+msgid "modulus of the theeth in mm"
+msgstr "歯のモジュール(mm)"
+
+#. parameter name
+#: boxes/generators/gearbox.py
+msgid "shaft"
+msgstr "軸"
+
+#. help for parameter shaft
+#: boxes/generators/gearbox.py
+msgid "diameter of the shaft"
+msgstr "軸の直径"
+
+#. parameter name
+#: boxes/generators/gearbox.py
+msgid "stages"
+msgstr "段数"
+
+#. help for parameter stages
+#: boxes/generators/gearbox.py
+msgid "number of stages in the gear reduction"
+msgstr "減速ギアの段数"
+
+#. name of box generator
+#: boxes/generators/heart.py
+msgid "HeartBox"
+msgstr "HeartBox"
+
+#. description of HeartBox
+#: boxes/generators/heart.py
+msgid "Box in the form of an heart"
+msgstr "ハート型の箱"
+
+msgid "HeartBox Settings"
+msgstr "HeartBoxの設定"
+
+#. possible choice for top
+#: boxes/generators/heart.py
+msgid "closed"
+msgstr "閉じた状態"
+#. possible choice for top
+#: boxes/generators/heart.py
+msgid "hole"
+msgstr "穴"
+
+#. possible choice for top
+#: boxes/generators/heart.py
+msgid "lid"
+msgstr "蓋"
+
+#. name of box generator
+#: boxes/generators/hingebox.py
+msgid "HingeBox"
+msgstr "HingeBox"
+
+#. description of HingeBox
+#: boxes/generators/hingebox.py
+msgid "Box with lid attached by cabinet hinges"
+msgstr "キャビネットヒンジ(蝶番)で蓋を取り付けた箱"
+
+msgid "HingeBox Settings"
+msgstr "HingeBoxの設定"
+
+#. parameter name
+#: boxes/generators/hingebox.py
+msgid "lidheight"
+msgstr "蓋の高さ"
+
+#. help for parameter lidheight
+#: boxes/generators/hingebox.py
+msgid "height of lid in mm"
+msgstr "蓋の高さ(mm)"
+
+#. parameter name
+#: boxes/generators/hingebox.py
+msgid "splitlid"
+msgstr "蓋の分割"
+
+#. help for parameter splitlid
+#: boxes/generators/hingebox.py
+msgid "split the lid in y direction (mm)"
+msgstr "蓋をY方向に分割する(mm)"
+
+msgid "Settings for Cabinet Hinges"
+msgstr "キャビネットヒンジの設定"
+
+#. parameter name for CabinetHinge
+#: boxes/generators/hingebox.py
+msgid "bore"
+msgstr "穴径"
+
+#. help for parameter bore
+#: boxes/generators/hingebox.py
+msgid "diameter of the pin hole in mm"
+msgstr "ピン穴の直径(mm)"
+
+#. parameter name for CabinetHinge
+#: boxes/generators/hingebox.py
+msgid "eyes_per_hinge"
+msgstr "ヒンジあたりのアイ数"
+
+#. help for parameter eyes_per_hinge
+#: boxes/generators/hingebox.py
+msgid "pieces per hinge"
+msgstr "ヒンジ1つあたりのパーツ数"
+
+#. parameter name for CabinetHinge
+#: boxes/generators/hingebox.py
+msgid "hinges"
+msgstr "ヒンジ"
+
+#. help for parameter hinges
+#: boxes/generators/hingebox.py
+msgid "number of hinges per edge"
+msgstr "1辺あたりのヒンジの数"
+
+#. help for parameter style
+#: boxes/generators/hingebox.py
+msgid "style of hinge used"
+msgstr "使用するヒンジのスタイル"
+
+#. possible choice for style
+#: boxes/generators/hingebox.py
+msgid "inside"
+msgstr "内側"
+
+#. parameter name for CabinetHinge
+#: boxes/generators/hingebox.py
+msgid "eye"
+msgstr "アイ"
+
+#. help for parameter eye
+#: boxes/generators/hingebox.py
+msgid "radius of the eye (in multiples of thickness)"
+msgstr "アイの半径(板厚の倍数)"
+
+#. help for parameter play
+#: boxes/generators/hingebox.py
+msgid "space between eyes (in multiples of thickness)"
+msgstr "アイ同士の間隔(板厚の倍数)"
+
+#. parameter name for CabinetHinge
+#: boxes/generators/hingebox.py
+msgid "spacing"
+msgstr "間隔"
+
+#. help for parameter spacing
+#: boxes/generators/hingebox.py
+msgid "minimum space around the hinge"
+msgstr "ヒンジの周囲に確保する最小の余白"
+
+#. name of box generator
+#: boxes/generators/hooks.py
+msgid "Hook"
+msgstr "Hook"
+
+#. description of Hook
+#: boxes/generators/hooks.py
+msgid "A hook wit a rectangular mouth to mount at the wall"
+msgstr "壁に取り付ける、長方形の口を持つフック"
+
+msgid "Hook Settings"
+msgstr "Hookの設定"
+
+#. help for parameter width
+#: boxes/generators/hooks.py
+msgid "width of the hook (back plate is a bit wider)"
+msgstr "フックの幅(背板は少し幅広)"
+
+#. help for parameter height
+#: boxes/generators/hooks.py
+msgid "inner height of the hook"
+msgstr "フックの内側の高さ"
+
+#. help for parameter depth
+#: boxes/generators/hooks.py
+msgid "inner depth of the hook"
+msgstr "フックの内側の奥行き"
+
+#. parameter name
+#: boxes/generators/hooks.py
+msgid "strength"
+msgstr "太さ"
+
+#. help for parameter strength
+#: boxes/generators/hooks.py
+msgid "width of the hook from the side"
+msgstr "横から見たフックの幅"
+
+#. help for parameter angle
+#: boxes/generators/hooks.py
+msgid "angle of the support underneeth"
+msgstr "下側の支えの角度"
+
+#. name of box generator
+#: boxes/generators/integratedhingebox.py
+msgid "IntegratedHingeBox"
+msgstr "IntegratedHingeBox"
+
+#. description of IntegratedHingeBox
+#: boxes/generators/integratedhingebox.py
+msgid "Box with lid and integraded hinge"
+msgstr "蓋と一体型ヒンジを備えた箱"
+
+msgid "IntegratedHingeBox Settings"
+msgstr "IntegratedHingeBoxの設定"
+
+msgid "Settings for Chest Hinges"
+msgstr "チェストヒンジの設定"
+
+#. parameter name for ChestHinge
+#: boxes/generators/integratedhingebox.py
+msgid "hinge_strength"
+msgstr "ヒンジの強度"
+
+#. parameter name for ChestHinge
+#: boxes/generators/integratedhingebox.py
+msgid "pin_height"
+msgstr "ピンの高さ"
+
+#. help for parameter pin_height
+#: boxes/generators/integratedhingebox.py
+msgid "radius of the disc rotating in the hinge"
+msgstr "ヒンジ内で回転する円盤の半径"
+
+#. name of box generator
+#: boxes/generators/laserclamp.py
+msgid "LaserClamp"
+msgstr "LaserClamp"
+
+#. description of LaserClamp
+#: boxes/generators/laserclamp.py
+msgid "A clamp to hold down material to a knife table"
+msgstr "材料をナイフ式テーブルに押さえつけて固定するクランプ"
+
+#. long description of LaserClamp in markdown
+#: boxes/generators/laserclamp.py
+msgid ""
+"You need a tension spring of the proper length to make the clamp work.\n"
+"Increace extraheight to get more space for the spring and to make the\n"
+"sliding mechanism less likely to bind. You may need to add some wax on the\n"
+"parts sliding on each other to reduce friction.\n"
+msgstr "クランプを機能させるには、適切な長さの引きばねが必要です。\nextraheightを大きくすると、ばねのためのスペースが増え、\nスライド機構が引っかかりにくくなります。互いに擦れ合う\n部品にワックスを塗って、摩擦を減らす必要があるかもしれません。\n"
+
+msgid "LaserClamp Settings"
+msgstr "LaserClampの設定"
+
+#. parameter name
+#: boxes/generators/laserclamp.py
+msgid "minheight"
+msgstr "最小高さ"
+
+#. help for parameter minheight
+#: boxes/generators/laserclamp.py
+msgid "minimal clamping height in mm"
+msgstr "クランプの最小高さ(mm)"
+
+#. parameter name
+#: boxes/generators/laserclamp.py
+msgid "maxheight"
+msgstr "最大高さ"
+
+#. help for parameter maxheight
+#: boxes/generators/laserclamp.py
+msgid "maximal clamping height in mm"
+msgstr "クランプの最大高さ(mm)"
+
+#. parameter name
+#: boxes/generators/laserclamp.py
+msgid "extraheight"
+msgstr "余裕高さ"
+
+#. help for parameter extraheight
+#: boxes/generators/laserclamp.py
+msgid "extra height to make operation smoother in mm"
+msgstr "動作を滑らかにするための余裕の高さ(mm)"
+
+#. name of box generator
+#: boxes/generators/lbeam.py
+msgid "LBeam"
+msgstr "LBeam"
+
+#. description of LBeam
+#: boxes/generators/lbeam.py
+msgid "Simple L-Beam: two pieces joined with a right angle"
+msgstr "シンプルなL字ビーム: 2枚のパーツを直角に接合したもの"
+
+msgid "LBeam Settings"
+msgstr "LBeamの設定"
+
+#. name of box generator
+#: boxes/generators/magazinefile.py
+msgid "MagazineFile"
+msgstr "MagazineFile"
+
+#. description of MagazineFile
+#: boxes/generators/magazinefile.py
+msgid "Open magazine file"
+msgstr "開放型のマガジンファイル(雑誌立て)"
+
+msgid "MagazineFile Settings"
+msgstr "MagazineFileの設定"
+
+#. name of box generator
+#: boxes/generators/makitapowersupply.py
+msgid "MakitaPowerSupply"
+msgstr "MakitaPowerSupply"
+
+#. description of MakitaPowerSupply
+#: boxes/generators/makitapowersupply.py
+msgid ""
+"Bench power supply powered with Maktia 18V battery or laptop power supply"
+msgstr "マキタ18Vバッテリーまたはノートパソコン用電源アダプターで動作する実験用電源"
+
+
+#. long description of MakitaPowerSupply in markdown
+#: boxes/generators/makitapowersupply.py
+msgid ""
+"\n"
+"Vitamins: DSP5005 (or similar) power supply, two banana sockets, two 4.8mm "
+"flat terminals with flat soldering tag\n"
+"\n"
+"To allow powering by laptop power supply: flip switch, Lenovo round socket "
+"(or adjust right  hole for different socket)\n"
+msgstr "\n購入部品: DSP5005(または同等品)の電源モジュール、バナナジャック2個、はんだ付け用の平端子が付いた4.8mm平型端子2個\n\nノートパソコン用電源アダプターでの給電を可能にするには: 切り替えスイッチとLenovoの丸型ソケット(別のソケットを使う場合は右側の穴を調整してください)\n"
+
+msgid "MakitaPowerSupply Settings"
+msgstr "MakitaPowerSupplyの設定"
+
+#. name of box generator
+#: boxes/generators/nemamount.py
+msgid "NemaMount"
+msgstr "NemaMount"
+
+#. description of NemaMount
+#: boxes/generators/nemamount.py
+msgid "Mounting braket for a Nema motor"
+msgstr "Nemaモーター用の取り付けブラケット"
+
+msgid "NemaMount Settings"
+msgstr "NemaMountの設定"
+
+#. parameter name
+#: boxes/generators/nemamount.py
+msgid "size"
+msgstr "サイズ"
+
+#. help for parameter size
+#: boxes/generators/nemamount.py
+msgid "Nema size of the motor"
+msgstr "モーターのNEMAサイズ"
+
+#. name of box generator
+#: boxes/generators/notesholder.py
+msgid "NotesHolder"
+msgstr "NotesHolder"
+
+#. description of NotesHolder
+#: boxes/generators/notesholder.py
+msgid "Box for holding a stack of paper, coasters etc"
+msgstr "紙の束やコースターなどを入れる箱"
+
+msgid "NotesHolder Settings"
+msgstr "NotesHolderの設定"
+
+#. parameter name
+#: boxes/generators/notesholder.py
+msgid "slots"
+msgstr "スリット"
+
+#. help for parameter slots
+#: boxes/generators/notesholder.py
+msgid "slots for grabbing the notes"
+msgstr "メモをつかむためのスリット"
+
+#. possible choice for slots
+#: boxes/generators/notesholder.py
+msgid "one"
+msgstr "1つ"
+
+#. possible choice for slots
+#: boxes/generators/notesholder.py
+msgid "two"
+msgstr "2つ"
+
+#. possible choice for slots
+#: boxes/generators/notesholder.py
+msgid "four"
+msgstr "4つ"
+
+#. name of box generator
+#: boxes/generators/openbox.py
+msgid "OpenBox"
+msgstr "OpenBox"
+
+#. description of OpenBox
+#: boxes/generators/openbox.py
+msgid "Box with top and front open"
+msgstr "上面と前面が開いた箱"
+
+msgid "OpenBox Settings"
+msgstr "OpenBoxの設定"
+
+#. name of box generator
+#: boxes/generators/organpipe.py
+msgid "OrganPipe"
+msgstr "OrganPipe"
+
+#. description of OrganPipe
+#: boxes/generators/organpipe.py
+msgid "Rectangular organ pipe based on pipecalc"
+msgstr "pipecalcに基づく角形のオルガンパイプ"
+
+msgid "OrganPipe Settings"
+msgstr "OrganPipeの設定"
+
+#. parameter name
+#: boxes/generators/organpipe.py
+msgid "pitch"
+msgstr "音高"
+
+#. possible choice for pitch
+#: boxes/generators/organpipe.py
+msgid "c#"
+msgstr "c#"
+
+#. possible choice for pitch
+#: boxes/generators/organpipe.py
+msgid "d"
+msgstr "d"
+
+#. possible choice for pitch
+#: boxes/generators/organpipe.py
+msgid "d#"
+msgstr "d#"
+
+#. possible choice for pitch
+#: boxes/generators/organpipe.py
+msgid "f#"
+msgstr "f#"
+
+#. possible choice for pitch
+#: boxes/generators/organpipe.py
+msgid "g"
+msgstr "g"
+
+#. possible choice for pitch
+#: boxes/generators/organpipe.py
+msgid "g#"
+msgstr "g#"
+
+#. possible choice for pitch
+#: boxes/generators/organpipe.py
+msgid "a"
+msgstr "a"
+
+#. possible choice for pitch
+#: boxes/generators/organpipe.py
+msgid "a#"
+msgstr "a#"
+
+#. possible choice for pitch
+#: boxes/generators/organpipe.py
+msgid "b"
+msgstr "b"
+
+#. parameter name
+#: boxes/generators/organpipe.py
+msgid "octave"
+msgstr "オクターブ"
+
+#. help for parameter octave
+#: boxes/generators/organpipe.py
+msgid "Octave in International Pitch Notation (2 == C)"
+msgstr "国際式音名表記でのオクターブ(2 == C)"
+
+#. parameter name
+#: boxes/generators/organpipe.py
+msgid "intonation"
+msgstr "イントネーション"
+
+#. help for parameter intonation
+#: boxes/generators/organpipe.py
+msgid "Intonation Number. 2 for max. efficiency, 3 max."
+msgstr "イントネーション番号。2は最大効率、3は最大"
+
+#. parameter name
+#: boxes/generators/organpipe.py
+msgid "mouthratio"
+msgstr "口の比率"
+
+#. help for parameter mouthratio
+#: boxes/generators/organpipe.py
+msgid ""
+"mouth to circumference ratio (0.1 to 0.45). Determines the width to depth "
+"ratio"
+msgstr "口と周囲長の比率(0.1〜0.45)。幅と奥行きの比を決定する"
+
+#. parameter name
+#: boxes/generators/organpipe.py
+msgid "cutup"
+msgstr "カットアップ"
+
+#. help for parameter cutup
+#: boxes/generators/organpipe.py
+msgid "Cutup to mouth ratio"
+msgstr "口に対するカットアップの比率"
+
+#. parameter name
+#: boxes/generators/organpipe.py
+msgid "mensur"
+msgstr "メンズール"
+
+#. help for parameter mensur
+#: boxes/generators/organpipe.py
+msgid "Distance in halftones in the Normalmensur by Töpfer"
+msgstr "テプファーの標準メンズールにおける半音単位の距離"
+
+#. parameter name
+#: boxes/generators/organpipe.py
+msgid "windpressure"
+msgstr "風圧"
+
+#. help for parameter windpressure
+#: boxes/generators/organpipe.py
+msgid "uses unit selected below"
+msgstr "下で選択した単位を使用"
+
+#. parameter name
+#: boxes/generators/organpipe.py
+msgid "windpressure_units"
+msgstr "風圧の単位"
+
+#. help for parameter windpressure_units
+#: boxes/generators/organpipe.py
+msgid "in Pa"
+msgstr "Pa単位"
+
+#. possible choice for windpressure_units
+#: boxes/generators/organpipe.py
+msgid "Pa"
+msgstr "Pa"
+
+#. possible choice for windpressure_units
+#: boxes/generators/organpipe.py
+msgid "mBar"
+msgstr "mBar"
+
+#. possible choice for windpressure_units
+#: boxes/generators/organpipe.py
+msgid "mmHg"
+msgstr "mmHg"
+
+#. possible choice for windpressure_units
+#: boxes/generators/organpipe.py
+msgid "mmH2O"
+msgstr "mmH2O"
+
+#. parameter name
+#: boxes/generators/organpipe.py
+msgid "stopped"
+msgstr "閉管"
+
+#. help for parameter stopped
+#: boxes/generators/organpipe.py
+msgid "pipe is closed at the top"
+msgstr "パイプの上端が閉じている"
+
+#. name of box generator
+#: boxes/generators/ottobody.py
+msgid "OttoBody"
+msgstr "OttoBody"
+
+#. description of OttoBody
+#: boxes/generators/ottobody.py
+msgid "Otto LC - a laser cut chassis for Otto DIY - body"
+msgstr "Otto LC - Otto DIY用のレーザーカット製シャーシ - ボディ"
+
+msgid "OttoBody Settings"
+msgstr "OttoBodyの設定"
+
+#. name of box generator
+#: boxes/generators/ottolegs.py
+msgid "OttoLegs"
+msgstr "OttoLegs"
+
+#. description of OttoLegs
+#: boxes/generators/ottolegs.py
+msgid "Otto LC - a laser cut chassis for Otto DIY - legs"
+msgstr "Otto LC - Otto DIY用のレーザーカット製シャーシ - 脚"
+
+msgid "OttoLegs Settings"
+msgstr "OttoLegsの設定"
+
+#. parameter name
+#: boxes/generators/ottolegs.py
+msgid "anklebolt1"
+msgstr "足首ボルト1"
+
+#. help for parameter anklebolt1
+#: boxes/generators/ottolegs.py
+msgid "diameter for hole for ankle bolts - foot side"
+msgstr "足首ボルト用の穴の直径 - 足側"
+
+#. parameter name
+#: boxes/generators/ottolegs.py
+msgid "anklebolt2"
+msgstr "足首ボルト2"
+
+#. help for parameter anklebolt2
+#: boxes/generators/ottolegs.py
+msgid "diameter for hole for ankle bolts - leg side"
+msgstr "足首ボルト用の穴の直径 - 脚側"
+
+#. parameter name
+#: boxes/generators/ottolegs.py
+msgid "length"
+msgstr "長さ"
+
+#. help for parameter length
+#: boxes/generators/ottolegs.py
+msgid "length of legs (34mm min)"
+msgstr "脚の長さ(最小34mm)"
+
+#. name of box generator
+#: boxes/generators/ottosoles.py
+msgid "OttoSoles"
+msgstr "OttoSoles"
+
+#. description of OttoSoles
+#: boxes/generators/ottosoles.py
+msgid "Foam soles for the OttO bot"
+msgstr "OttO bot用のフォームソール(発泡素材の靴底)"
+
+msgid "OttoSoles Settings"
+msgstr "OttoSolesの設定"
+
+#. help for parameter width
+#: boxes/generators/ottosoles.py
+msgid "width of sole stripe"
+msgstr "ソールのストライプの幅"
+
+#. parameter name
+#: boxes/generators/ottosoles.py
+msgid "chamfer"
+msgstr "面取り"
+
+#. help for parameter chamfer
+#: boxes/generators/ottosoles.py
+msgid "chamfer at the corners"
+msgstr "角の面取り"
+
+#. help for parameter num
+#: boxes/generators/ottosoles.py
+msgid "number of soles"
+msgstr "ソールの数"
+
+#. name of box generator
+#: boxes/generators/paintbox.py
+msgid "PaintStorage"
+msgstr "PaintStorage"
+
+#. description of PaintStorage
+#: boxes/generators/paintbox.py
+msgid "Stackable paint storage"
+msgstr "積み重ね可能な塗料の収納"
+
+msgid "PaintStorage Settings"
+msgstr "PaintStorageの設定"
+
+#. parameter name
+#: boxes/generators/paintbox.py
+msgid "canheight"
+msgstr "缶の高さ"
+
+#. help for parameter canheight
+#: boxes/generators/paintbox.py
+msgid "Height of the paintcans"
+msgstr "塗料缶の高さ"
+
+#. parameter name
+#: boxes/generators/paintbox.py
+msgid "candiameter"
+msgstr "缶の直径"
+
+#. help for parameter candiameter
+#: boxes/generators/paintbox.py
+msgid "Diameter of the paintcans"
+msgstr "塗料缶の直径"
+
+#. parameter name
+#: boxes/generators/paintbox.py
+msgid "minspace"
+msgstr "最小間隔"
+
+#. help for parameter minspace
+#: boxes/generators/paintbox.py
+msgid "Minimum space between the paintcans"
+msgstr "塗料缶同士の最小間隔"
+
+#. parameter name
+#: boxes/generators/paintbox.py
+msgid "hexpattern"
+msgstr "六角配置"
+
+#. help for parameter hexpattern
+#: boxes/generators/paintbox.py
+msgid "Use hexagonal arrangement for the holes instead of orthogonal"
+msgstr "穴を直交配置ではなく六角(千鳥)配置にする"
+
+#. name of box generator
+#: boxes/generators/planetary.py
+msgid "Planetary"
+msgstr "Planetary"
+
+#. description of Planetary
+#: boxes/generators/planetary.py
+msgid "Planetary Gear with possibly multiple identical stages"
+msgstr "同一の段を複数持つことができる遊星ギア"
+
+msgid "Planetary Settings"
+msgstr "Planetaryの設定"
+
+#. parameter name
+#: boxes/generators/planetary.py
+msgid "sunteeth"
+msgstr "太陽ギアの歯数"
+
+#. help for parameter sunteeth
+#: boxes/generators/planetary.py
+msgid "number of teeth on sun gear"
+msgstr "太陽ギアの歯の数"
+
+#. parameter name
+#: boxes/generators/planetary.py
+msgid "planetteeth"
+msgstr "遊星ギアの歯数"
+
+#. help for parameter planetteeth
+#: boxes/generators/planetary.py
+msgid "number of teeth on planets"
+msgstr "遊星ギアの歯の数"
+
+#. parameter name
+#: boxes/generators/planetary.py
+msgid "maxplanets"
+msgstr "遊星ギアの最大数"
+
+#. help for parameter maxplanets
+#: boxes/generators/planetary.py
+msgid "limit the number of planets (0 for as much as fit)"
+msgstr "遊星ギアの数を制限する(入るだけ配置する場合は0)"
+
+#. parameter name
+#: boxes/generators/planetary.py
+msgid "deltateeth"
+msgstr "歯数差"
+
+#. help for parameter deltateeth
+#: boxes/generators/planetary.py
+msgid "enable secondary ring with given delta to the ring gear"
+msgstr "リングギアとの差が指定値になる2つ目のリングを有効にする"
+
+#. name of box generator
+#: boxes/generators/planetary2.py
+msgid "Planetary2"
+msgstr "Planetary2"
+
+#. description of Planetary2
+#: boxes/generators/planetary2.py
+msgid "Balanced force Difference Planetary Gear"
+msgstr "力がバランスした差動遊星ギア"
+
+msgid "Planetary2 Settings"
+msgstr "Planetary2の設定"
+
+#. parameter name
+#: boxes/generators/planetary2.py
+msgid "profile"
+msgstr "プロファイル"
+
+#. help for parameter profile
+#: boxes/generators/planetary2.py
+msgid "profile of the teeth/belt"
+msgstr "歯/ベルトのプロファイル"
+
+#. possible choice for profile
+#: boxes/generators/planetary2.py
+msgid "40DP"
+msgstr "40DP"
+
+#. possible choice for profile
+#: boxes/generators/planetary2.py
+msgid "AT5"
+msgstr "AT5"
+
+#. possible choice for profile
+#: boxes/generators/planetary2.py
+msgid "GT2_2mm"
+msgstr "GT2_2mm"
+
+#. possible choice for profile
+#: boxes/generators/planetary2.py
+msgid "GT2_3mm"
+msgstr "GT2_3mm"
+
+#. possible choice for profile
+#: boxes/generators/planetary2.py
+msgid "GT2_5mm"
+msgstr "GT2_5mm"
+
+#. possible choice for profile
+#: boxes/generators/planetary2.py
+msgid "H"
+msgstr "H"
+
+#. possible choice for profile
+#: boxes/generators/planetary2.py
+msgid "HTD_3mm"
+msgstr "HTD_3mm"
+
+#. possible choice for profile
+#: boxes/generators/planetary2.py
+msgid "HTD_5mm"
+msgstr "HTD_5mm"
+
+#. possible choice for profile
+#: boxes/generators/planetary2.py
+msgid "HTD_8mm"
+msgstr "HTD_8mm"
+
+#. possible choice for profile
+#: boxes/generators/planetary2.py
+msgid "MXL"
+msgstr "MXL"
+
+#. possible choice for profile
+#: boxes/generators/planetary2.py
+msgid "T10"
+msgstr "T10"
+
+#. possible choice for profile
+#: boxes/generators/planetary2.py
+msgid "T2_5"
+msgstr "T2_5"
+
+#. possible choice for profile
+#: boxes/generators/planetary2.py
+msgid "T5"
+msgstr "T5"
+
+#. possible choice for profile
+#: boxes/generators/planetary2.py
+msgid "XL"
+msgstr "XL"
+
+#. parameter name
+#: boxes/generators/planetary2.py
+msgid "screw1"
+msgstr "ネジ1"
+
+#. help for parameter screw1
+#: boxes/generators/planetary2.py
+msgid "diameter of lower part of the screw hole"
+msgstr "ネジ穴の下側部分の直径"
+
+#. parameter name
+#: boxes/generators/planetary2.py
+msgid "screw2"
+msgstr "ネジ2"
+
+#. help for parameter screw2
+#: boxes/generators/planetary2.py
+msgid "diameter of upper part of the screw hole"
+msgstr "ネジ穴の上側部分の直径"
+
+#. parameter name
+#: boxes/generators/planetary2.py
+msgid "pinsize"
+msgstr "ピンのサイズ"
+
+#. help for parameter pinsize
+#: boxes/generators/planetary2.py
+msgid "diameter of alignment pins"
+msgstr "位置合わせ用ピンの直径"
+
+#. name of box generator
+#: boxes/generators/polehook.py
+msgid "PoleHook"
+msgstr "PoleHook"
+
+#. description of PoleHook
+#: boxes/generators/polehook.py
+msgid "Hook for pole like things to be clamped to another pole"
+msgstr "ポール状のものを別のポールに固定するためのフック"
+
+msgid "PoleHook Settings"
+msgstr "PoleHookの設定"
+
+#. help for parameter diameter
+#: boxes/generators/polehook.py
+msgid "diameter of the thing to hook"
+msgstr "フックにかけるものの直径"
+
+#. parameter name
+#: boxes/generators/polehook.py
+msgid "screw"
+msgstr "ネジ"
+
+#. help for parameter screw
+#: boxes/generators/polehook.py
+msgid "diameter of the screw in mm"
+msgstr "ネジの直径(mm)"
+
+#. parameter name
+#: boxes/generators/polehook.py
+msgid "screwhead"
+msgstr "ネジ頭"
+
+#. help for parameter screwhead
+#: boxes/generators/polehook.py
+msgid "with of the screw head in mm"
+msgstr "ネジ頭の幅(mm)"
+
+#. parameter name
+#: boxes/generators/polehook.py
+msgid "screwheadheight"
+msgstr "ネジ頭の高さ"
+
+#. help for parameter screwheadheight
+#: boxes/generators/polehook.py
+msgid "height of the screw head in mm"
+msgstr "ネジ頭の高さ(mm)"
+
+#. parameter name
+#: boxes/generators/polehook.py
+msgid "pin"
+msgstr "ピン"
+
+#. help for parameter pin
+#: boxes/generators/polehook.py
+msgid "diameter of the pin in mm"
+msgstr "ピンの直径(mm)"
+
+#. name of box generator
+#: boxes/generators/pulley.py
+msgid "Pulley"
+msgstr "Pulley"
+
+#. description of Pulley
+#: boxes/generators/pulley.py
+msgid "Timing belt pulleys for different profiles"
+msgstr "さまざまなプロファイルに対応するタイミングベルト用プーリー"
+
+msgid "Pulley Settings"
+msgstr "Pulleyの設定"
+
+#. parameter name
+#: boxes/generators/pulley.py
+msgid "teeth"
+msgstr "歯数"
+
+#. help for parameter axle
+#: boxes/generators/pulley.py
+msgid "diameter of the axle"
+msgstr "軸の直径"
+
+#. parameter name
+#: boxes/generators/pulley.py
+msgid "insideout"
+msgstr "裏返し"
+
+#. help for parameter insideout
+#: boxes/generators/pulley.py
+msgid "create a ring gear with the belt being pushed against from within"
+msgstr "ベルトを内側から押し当てる形のリングギアを作成する"
+
+#. help for parameter top
+#: boxes/generators/pulley.py
+msgid "overlap of top rim (zero for none)"
+msgstr "上部の縁の重なり(なしの場合は0)"
+
+#. name of box generator
+#: boxes/generators/rack19box.py
+msgid "Rack19Box"
+msgstr "Rack19Box"
+
+#. description of Rack19Box
+#: boxes/generators/rack19box.py
+msgid "Closed box with screw on top for mounting in a 19\" rack."
+msgstr "19インチラックに取り付けるための、上部をネジ止めする閉じた箱。"
+
+msgid "Rack19Box Settings"
+msgstr "Rack19Boxの設定"
+
+#. help for parameter depth
+#: boxes/generators/rack19box.py
+msgid "inner depth in mm"
+msgstr "内寸の奥行き(mm)"
+
+#. help for parameter height
+#: boxes/generators/rack19box.py
+msgid "height in rack units"
+msgstr "ラックユニット数での高さ"
+
+#. name of box generator
+#: boxes/generators/rack10box.py
+msgid "Rack10Box"
+msgstr "Rack10Box"
+
+#. description of Rack10Box
+#: boxes/generators/rack10box.py
+msgid "Closed box with screw on top for mounting in a 10\" rack."
+msgstr "10インチラックに取り付けるための、上部をネジ止めする閉じた箱。"
+
+msgid "Rack10Box Settings"
+msgstr "Rack10Boxの設定"
+
+#. name of box generator
+#: boxes/generators/rackbox.py
+msgid "RackBox"
+msgstr "RackBox"
+
+msgid "RackBox Settings"
+msgstr "RackBoxの設定"
+
+#. name of box generator
+#: boxes/generators/rectangularWall.py
+msgid "RectangularWall"
+msgstr "RectangularWall"
+
+#. description of RectangularWall
+#: boxes/generators/rectangularWall.py
+msgid "Simple wall"
+msgstr "シンプルな壁"
+
+msgid "RectangularWall Settings"
+msgstr "RectangularWallの設定"
+
+#. possible choice for bottom_edge
+#: boxes/generators/rectangularWall.py
+msgid "C"
+msgstr "C"
+
+#. possible choice for bottom_edge
+#: boxes/generators/rectangularWall.py
+msgid "D"
+msgstr "D"
+
+#. possible choice for bottom_edge
+#: boxes/generators/rectangularWall.py
+msgid "I"
+msgstr "I"
+
+#. possible choice for bottom_edge
+#: boxes/generators/rectangularWall.py
+msgid "j"
+msgstr "j"
+
+#. possible choice for bottom_edge
+#: boxes/generators/rectangularWall.py
+msgid "J"
+msgstr "J"
+
+#. possible choice for bottom_edge
+#: boxes/generators/rectangularWall.py
+msgid "K"
+msgstr "K"
+
+#. possible choice for bottom_edge
+#: boxes/generators/rectangularWall.py
+msgid "l"
+msgstr "l"
+
+#. possible choice for bottom_edge
+#: boxes/generators/rectangularWall.py
+msgid "m"
+msgstr "m"
+
+#. possible choice for bottom_edge
+#: boxes/generators/rectangularWall.py
+msgid "M"
+msgstr "M"
+
+#. possible choice for bottom_edge
+#: boxes/generators/rectangularWall.py
+msgid "o"
+msgstr "o"
+
+#. possible choice for bottom_edge
+#: boxes/generators/rectangularWall.py
+msgid "O"
+msgstr "O"
+
+#. possible choice for bottom_edge
+#: boxes/generators/rectangularWall.py
+msgid "p"
+msgstr "p"
+
+#. possible choice for bottom_edge
+#: boxes/generators/rectangularWall.py
+msgid "P"
+msgstr "P"
+
+#. possible choice for bottom_edge
+#: boxes/generators/rectangularWall.py
+msgid "q"
+msgstr "q"
+
+#. possible choice for bottom_edge
+#: boxes/generators/rectangularWall.py
+msgid "Q"
+msgstr "Q"
+
+#. possible choice for bottom_edge
+#: boxes/generators/rectangularWall.py
+msgid "R"
+msgstr "R"
+
+#. possible choice for bottom_edge
+#: boxes/generators/rectangularWall.py
+msgid "u"
+msgstr "u"
+
+#. possible choice for bottom_edge
+#: boxes/generators/rectangularWall.py
+msgid "U"
+msgstr "U"
+
+#. possible choice for bottom_edge
+#: boxes/generators/rectangularWall.py
+msgid "V"
+msgstr "V"
+
+#. parameter name
+#: boxes/generators/rectangularWall.py
+msgid "right_edge"
+msgstr "右側の縁"
+
+#. help for parameter right_edge
+#: boxes/generators/rectangularWall.py
+msgid "edge type for right edge"
+msgstr "右側の縁の種類"
+
+#. parameter name
+#: boxes/generators/rectangularWall.py
+msgid "left_edge"
+msgstr "左側の縁"
+
+#. help for parameter left_edge
+#: boxes/generators/rectangularWall.py
+msgid "edge type for left edge"
+msgstr "左側の縁の種類"
+
+msgid "Settings for Dove Tail Joints"
+msgstr "あり継ぎ(ドーブテール)の設定"
+
+#. help for parameter angle
+#: boxes/generators/rectangularWall.py
+msgid "how much should fingers widen (-80 to 80)"
+msgstr "フィンガーをどれだけ広げるか(-80〜80)"
+
+#. help for parameter depth
+#: boxes/generators/rectangularWall.py
+msgid "how far the dove tails stick out of/into the edge"
+msgstr "あり(ドーブテール)が縁から突き出る/へこむ距離"
+
+#. help for parameter radius
+#: boxes/generators/rectangularWall.py
+msgid "radius used on all four corners"
+msgstr "4つの角すべてに使う半径"
+
+#. help for parameter size
+#: boxes/generators/rectangularWall.py
+msgid "from one middle of a dove tail to another"
+msgstr "あり形の中心から次の中心まで"
+
+msgid "Settings for rack (and pinion) edge"
+msgstr "ラック(&ピニオン)の縁の設定"
+
+#. help for parameter angle
+#: boxes/generators/rectangularWall.py
+msgid "pressure angle"
+msgstr "圧力角"
+
+#. parameter name for Gear
+#: boxes/generators/rectangularWall.py
+msgid "clearance"
+msgstr "クリアランス"
+
+#. parameter name for Gear
+#: boxes/generators/rectangularWall.py
+msgid "dimension"
+msgstr "寸法"
+
+#. help for parameter dimension
+#: boxes/generators/rectangularWall.py
+msgid "modulus of the gear (in mm)"
+msgstr "ギアのモジュール(mm)"
+
+#. help for parameter profile_shift
+#: boxes/generators/rectangularWall.py
+msgid "Profile shift"
+msgstr "転位"
+
+msgid "Settings for GrippingEdge"
+msgstr "GrippingEdgeの設定"
+
+#. help for parameter outset
+#: boxes/generators/rectangularWall.py
+msgid "extend outward the straight edge"
+msgstr "直線の縁を外側に延長する"
+
+#. help for parameter style
+#: boxes/generators/rectangularWall.py
+msgid "\"wave\" or \"bumps\""
+msgstr "\"wave\" または \"bumps\""
+
+#. possible choice for style
+#: boxes/generators/rectangularWall.py
+msgid "wave"
+msgstr "wave"
+
+#. possible choice for style
+#: boxes/generators/rectangularWall.py
+msgid "bumps"
+msgstr "bumps"
+
+#. help for parameter depth
+#: boxes/generators/rectangularWall.py
+msgid "depth of the grooves"
+msgstr "溝の深さ"
+
+#. name of box generator
+#: boxes/generators/regularbox.py
+msgid "RegularBox"
+msgstr "RegularBox"
+
+#. description of RegularBox
+#: boxes/generators/regularbox.py
+msgid "Box with regular polygon as base"
+msgstr "正多角形を底面とする箱"
+
+msgid "RegularBox Settings"
+msgstr "RegularBoxの設定"
+
+#. help for parameter radius
+#: boxes/generators/regularbox.py
+msgid "inner radius if the box (at the corners)"
+msgstr "箱の内側の半径(角の部分)"
+
+#. help for parameter n
+#: boxes/generators/regularbox.py
+msgid "number of sides"
+msgstr "辺の数"
+
+#. possible choice for top
+#: boxes/generators/regularbox.py
+msgid "round lid"
+msgstr "丸い蓋"
+
+#. name of box generator
+#: boxes/generators/robotarm.py
+msgid "RobotArm"
+msgstr "RobotArm"
+
+#. description of RobotArm
+#: boxes/generators/robotarm.py
+msgid "Segments of servo powered robot arm"
+msgstr "サーボ駆動のロボットアームのセグメント"
+
+msgid "RobotArm Settings"
+msgstr "RobotArmの設定"
+
+#. parameter name
+#: boxes/generators/robotarm.py
+msgid "type1"
+msgstr "タイプ1"
+
+#. help for parameter type1
+#: boxes/generators/robotarm.py
+msgid "type of arm segment"
+msgstr "アームセグメントの種類"
+
+#. possible choice for type1
+#: boxes/generators/robotarm.py
+msgid "RobotArmMM"
+msgstr "RobotArmMM"
+
+#. possible choice for type1
+#: boxes/generators/robotarm.py
+msgid "RobotArmMm"
+msgstr "RobotArmMm"
+
+#. possible choice for type1
+#: boxes/generators/robotarm.py
+msgid "RobotArmUU"
+msgstr "RobotArmUU"
+
+#. possible choice for type1
+#: boxes/generators/robotarm.py
+msgid "RobotArmUu"
+msgstr "RobotArmUu"
+
+#. possible choice for type1
+#: boxes/generators/robotarm.py
+msgid "RobotArmMu"
+msgstr "RobotArmMu"
+
+#. parameter name
+#: boxes/generators/robotarm.py
+msgid "servo1a"
+msgstr "サーボ1a"
+
+#. help for parameter servo1a
+#: boxes/generators/robotarm.py
+msgid "type of servo to use"
+msgstr "使用するサーボの種類"
+
+#. possible choice for servo1a
+#: boxes/generators/robotarm.py
+msgid "Servo9g"
+msgstr "Servo9g"
+
+#. parameter name
+#: boxes/generators/robotarm.py
+msgid "servo1b"
+msgstr "サーボ1b"
+
+#. help for parameter servo1b
+#: boxes/generators/robotarm.py
+msgid "type of servo to use on second side (if different is supported)"
+msgstr "2つ目の側面に使用するサーボの種類(異なるものに対応している場合)"
+
+#. parameter name
+#: boxes/generators/robotarm.py
+msgid "length1"
+msgstr "長さ1"
+
+#. help for parameter length1
+#: boxes/generators/robotarm.py
+msgid "length of segment axle to axle"
+msgstr "軸から軸までのセグメントの長さ"
+
+#. parameter name
+#: boxes/generators/robotarm.py
+msgid "type2"
+msgstr "タイプ2"
+
+#. parameter name
+#: boxes/generators/robotarm.py
+msgid "servo2a"
+msgstr "サーボ2a"
+
+#. parameter name
+#: boxes/generators/robotarm.py
+msgid "servo2b"
+msgstr "サーボ2b"
+
+#. parameter name
+#: boxes/generators/robotarm.py
+msgid "length2"
+msgstr "長さ2"
+
+#. parameter name
+#: boxes/generators/robotarm.py
+msgid "type3"
+msgstr "タイプ3"
+
+#. parameter name
+#: boxes/generators/robotarm.py
+msgid "servo3a"
+msgstr "サーボ3a"
+
+#. parameter name
+#: boxes/generators/robotarm.py
+msgid "servo3b"
+msgstr "サーボ3b"
+
+#. parameter name
+#: boxes/generators/robotarm.py
+msgid "length3"
+msgstr "長さ3"
+
+#. parameter name
+#: boxes/generators/robotarm.py
+msgid "type4"
+msgstr "タイプ4"
+
+#. parameter name
+#: boxes/generators/robotarm.py
+msgid "servo4a"
+msgstr "サーボ4a"
+
+#. parameter name
+#: boxes/generators/robotarm.py
+msgid "servo4b"
+msgstr "サーボ4b"
+
+#. parameter name
+#: boxes/generators/robotarm.py
+msgid "length4"
+msgstr "長さ4"
+
+#. parameter name
+#: boxes/generators/robotarm.py
+msgid "type5"
+msgstr "タイプ5"
+
+#. parameter name
+#: boxes/generators/robotarm.py
+msgid "servo5a"
+msgstr "サーボ5a"
+
+#. parameter name
+#: boxes/generators/robotarm.py
+msgid "servo5b"
+msgstr "サーボ5b"
+
+#. parameter name
+#: boxes/generators/robotarm.py
+msgid "length5"
+msgstr "長さ5"
+
+#. name of box generator
+#: boxes/generators/rotary.py
+msgid "Rotary"
+msgstr "Rotary"
+
+#. description of Rotary
+#: boxes/generators/rotary.py
+msgid "Rotary Attachment for engraving cylindrical objects in a laser cutter"
+msgstr "レーザーカッターで円筒形のものに彫刻するためのロータリーアタッチメント"
+
+msgid "Rotary Settings"
+msgstr "Rotaryの設定"
+
+#. help for parameter diameter
+#: boxes/generators/rotary.py
+msgid "outer diameter of the wheels (including O rings)"
+msgstr "車輪の外径(Oリングを含む)"
+
+#. parameter name
+#: boxes/generators/rotary.py
+msgid "rubberthickness"
+msgstr "ゴムの太さ"
+
+#. help for parameter rubberthickness
+#: boxes/generators/rotary.py
+msgid "diameter of the strings of the O rings"
+msgstr "Oリングの線径"
+
+#. help for parameter axle
+#: boxes/generators/rotary.py
+msgid "diameter of the axles"
+msgstr "軸の直径"
+
+#. parameter name
+#: boxes/generators/rotary.py
+msgid "knifethickness"
+msgstr "ナイフの厚み"
+
+#. help for parameter knifethickness
+#: boxes/generators/rotary.py
+msgid "thickness of the knifes in mm. Use 0 for use with honey comb table."
+msgstr "ナイフ(刃)の厚み(mm)。ハニカムテーブルで使用する場合は0にしてください。"
+
+#. parameter name
+#: boxes/generators/rotary.py
+msgid "beamwidth"
+msgstr "ビームの幅"
+
+#. help for parameter beamwidth
+#: boxes/generators/rotary.py
+msgid "width of the (aluminium) profile connecting the parts"
+msgstr "部品をつなぐ(アルミ)プロファイルの幅"
+
+#. parameter name
+#: boxes/generators/rotary.py
+msgid "beamheight"
+msgstr "ビームの高さ"
+
+#. help for parameter beamheight
+#: boxes/generators/rotary.py
+msgid "height of the (aluminium) profile connecting the parts"
+msgstr "部品をつなぐ(アルミ)プロファイルの高さ"
+
+#. name of box generator
+#: boxes/generators/roundedbox.py
+msgid "RoundedBox"
+msgstr "RoundedBox"
+
+#. description of RoundedBox
+#: boxes/generators/roundedbox.py
+msgid "Box with vertical edges rounded"
+msgstr "縦の縁が丸い箱"
+
+msgid "RoundedBox Settings"
+msgstr "RoundedBoxの設定"
+
+#. parameter name
+#: boxes/generators/roundedbox.py
+msgid "wallpieces"
+msgstr "外壁のパーツ数"
+
+#. help for parameter wallpieces
+#: boxes/generators/roundedbox.py
+msgid "# pieces of outer wall"
+msgstr "外壁のパーツ数"
+
+#. name of box generator
+#: boxes/generators/royalgame.py
+msgid "RoyalGame"
+msgstr "RoyalGame"
+
+#. description of RoyalGame
+#: boxes/generators/royalgame.py
+msgid "The Royal Game of Ur"
+msgstr "ウルのロイヤルゲーム"
+
+#. long description of RoyalGame in markdown
+#: boxes/generators/royalgame.py
+msgid ""
+"Most of the blue lines need to be engraved by cutting with high speed and "
+"low power. But there are three blue holes that actually need to be cut: The "
+"grip hole in the lid and two tiny rectangles on the top and bottom for the "
+"lid to grip into.\n"
+msgstr "青い線のほとんどは、高速・低出力でなぞって彫刻する必要があります。ただし、実際に切断が必要な青い穴が3か所あります: 蓋のつかみ穴と、蓋がはまり込む上下の小さな長方形2か所です。\n"
+
+msgid "RoyalGame Settings"
+msgstr "RoyalGameの設定"
+
+#. name of box generator
+#: boxes/generators/shutterbox.py
+msgid "ShutterBox"
+msgstr "ShutterBox"
+
+#. description of ShutterBox
+#: boxes/generators/shutterbox.py
+msgid "Box with a rolling shutter made of flex"
+msgstr "フレックスで作ったロールシャッター付きの箱"
+
+#. long description of ShutterBox in markdown
+#: boxes/generators/shutterbox.py
+msgid "Beware of the rolling shutter effect! Use wax on sliding surfaces."
+msgstr "ローリングシャッター現象にご注意ください! 摺動面にはワックスを塗ってください。"
+
+msgid "ShutterBox Settings"
+msgstr "ShutterBoxの設定"
+
+#. help for parameter style
+#: boxes/generators/shutterbox.py
+msgid "Number of rounded top corners"
+msgstr "丸くする上部の角の数"
+
+#. possible choice for style
+#: boxes/generators/shutterbox.py
+msgid "single"
+msgstr "1つ"
+
+#. possible choice for style
+#: boxes/generators/shutterbox.py
+msgid "double"
+msgstr "2つ"
+
+#. name of box generator
+#: boxes/generators/silverwarebox.py
+msgid "Silverware"
+msgstr "Silverware"
+
+#. description of Silverware
+#: boxes/generators/silverwarebox.py
+msgid ""
+"\n"
+"    Cuttlery stand with carrying grip\n"
+"    using flex for rounded corners\n"
+"    "
+msgstr "\n    持ち手付きのカトラリースタンド\n    丸い角にはフレックスを使用\n    "
+
+msgid "Silverware Settings"
+msgstr "Silverwareの設定"
+
+#. parameter name
+#: boxes/generators/silverwarebox.py
+msgid "cornerradius"
+msgstr "角の半径"
+
+#. help for parameter cornerradius
+#: boxes/generators/silverwarebox.py
+msgid "Radius of the corners"
+msgstr "角の半径"
+
+#. parameter name
+#: boxes/generators/silverwarebox.py
+msgid "handleheight"
+msgstr "持ち手の高さ"
+
+#. help for parameter handleheight
+#: boxes/generators/silverwarebox.py
+msgid "Height of the handle"
+msgstr "持ち手の高さ"
+
+#. parameter name
+#: boxes/generators/silverwarebox.py
+msgid "handlewidth"
+msgstr "持ち手の幅"
+
+#. help for parameter handlewidth
+#: boxes/generators/silverwarebox.py
+msgid "Width of the handle"
+msgstr "持ち手の幅"
+
+#. name of box generator
+#: boxes/generators/slatwall.py
+msgid "SlatwallEdges"
+msgstr "SlatwallEdges"
+
+#. description of SlatwallEdges
+#: boxes/generators/slatwall.py
+msgid "Shows the different edge types for slat walls"
+msgstr "スラットウォール用のさまざまな縁の種類を表示"
+
+msgid "SlatwallEdges Settings"
+msgstr "SlatwallEdgesの設定"
+
+msgid "Settings for SlatWallEdges"
+msgstr "SlatWallEdgesの設定"
+
+#. parameter name for SlatWall
+#: boxes/generators/slatwall.py
+msgid "bottom_hook"
+msgstr "下側のフック"
+
+#. help for parameter bottom_hook
+#: boxes/generators/slatwall.py
+msgid "\"spring\", \"stud\" or \"none\""
+msgstr "\"spring\"、\"stud\"、または \"none\""
+
+#. possible choice for bottom_hook
+#: boxes/generators/slatwall.py
+msgid "hook"
+msgstr "hook"
+
+#. possible choice for bottom_hook
+#: boxes/generators/slatwall.py
+msgid "stud"
+msgstr "stud"
+
+#. parameter name for SlatWall
+#: boxes/generators/slatwall.py
+msgid "hook_extra_height"
+msgstr "フックの余裕高さ"
+
+#. help for parameter hook_extra_height
+#: boxes/generators/slatwall.py
+msgid "space surrounding connectors (in multiples of thickness)"
+msgstr "コネクターの周囲の余白(板厚の倍数)"
+
+#. name of box generator
+#: boxes/generators/slatwallcaliperholder.py
+msgid "SlatwallCaliper"
+msgstr "SlatwallCaliper"
+
+#. description of SlatwallCaliper
+#: boxes/generators/slatwallcaliperholder.py
+msgid "Holds a single caliper to a slat wall"
+msgstr "スラットウォールにノギスを1本固定するホルダー"
+
+msgid "SlatwallCaliper Settings"
+msgstr "SlatwallCaliperの設定"
+
+#. help for parameter width
+#: boxes/generators/slatwallcaliperholder.py
+msgid "width of the long end"
+msgstr "長い側の幅"
+
+#. parameter name
+#: boxes/generators/slatwallcaliperholder.py
+msgid "heigth"
+msgstr "高さ"
+
+#. help for parameter heigth
+#: boxes/generators/slatwallcaliperholder.py
+msgid "heigth of the body"
+msgstr "本体の高さ"
+
+#. name of box generator
+#: boxes/generators/slatwallconsole.py
+msgid "SlatwallConsole"
+msgstr "SlatwallConsole"
+
+#. description of SlatwallConsole
+#: boxes/generators/slatwallconsole.py
+msgid "Outset and angled plate to mount stuff to"
+msgstr "物を取り付けるための、張り出して角度のついたプレート"
+
+msgid "SlatwallConsole Settings"
+msgstr "SlatwallConsoleの設定"
+
+#. parameter name
+#: boxes/generators/slatwallconsole.py
+msgid "top_depth"
+msgstr "上部の奥行き"
+
+#. help for parameter top_depth
+#: boxes/generators/slatwallconsole.py
+msgid "depth at the top"
+msgstr "上部の奥行き"
+
+#. parameter name
+#: boxes/generators/slatwallconsole.py
+msgid "bottom_depth"
+msgstr "底部の奥行き"
+
+#. help for parameter bottom_depth
+#: boxes/generators/slatwallconsole.py
+msgid "depth at the bottom"
+msgstr "底部の奥行き"
+
+#. name of box generator
+#: boxes/generators/slatwalldrillbox.py
+msgid "SlatwallDrillBox"
+msgstr "SlatwallDrillBox"
+
+#. description of SlatwallDrillBox
+#: boxes/generators/slatwalldrillbox.py
+msgid "Box for drills with each compartment with a different height"
+msgstr "区画ごとに高さが異なる、ドリル用の箱"
+
+msgid "SlatwallDrillBox Settings"
+msgstr "SlatwallDrillBoxの設定"
+
+#. parameter name
+#: boxes/generators/slatwalldrillbox.py
+msgid "extra_height"
+msgstr "追加の高さ"
+
+#. help for parameter extra_height
+#: boxes/generators/slatwalldrillbox.py
+msgid "height difference left to right"
+msgstr "左右の高さの差"
+
+#. name of box generator
+#: boxes/generators/slatwallplaneholder.py
+msgid "SlatwallPlaneHolder"
+msgstr "SlatwallPlaneHolder"
+
+#. description of SlatwallPlaneHolder
+#: boxes/generators/slatwallplaneholder.py
+msgid "Hold a plane to a slatwall"
+msgstr "スラットウォールに鉋(かんな)を固定するホルダー"
+
+msgid "SlatwallPlaneHolder Settings"
+msgstr "SlatwallPlaneHolderの設定"
+
+#. help for parameter width
+#: boxes/generators/slatwallplaneholder.py
+msgid "width of the plane"
+msgstr "鉋の幅"
+
+#. help for parameter length
+#: boxes/generators/slatwallplaneholder.py
+msgid "legth of the plane"
+msgstr "鉋の長さ"
+
+#. parameter name
+#: boxes/generators/slatwallplaneholder.py
+msgid "hold_length"
+msgstr "押さえの長さ"
+
+#. help for parameter hold_length
+#: boxes/generators/slatwallplaneholder.py
+msgid "legth of the part hiolding the plane over the front"
+msgstr "鉋を前面で押さえる部分の長さ"
+
+#. help for parameter height
+#: boxes/generators/slatwallplaneholder.py
+msgid "height of the front of plane"
+msgstr "鉋の前面の高さ"
+
+#. name of box generator
+#: boxes/generators/slatwallpliersholder.py
+msgid "SlatwallPliersHolder"
+msgstr "SlatwallPliersHolder"
+
+#. description of SlatwallPliersHolder
+#: boxes/generators/slatwallpliersholder.py
+msgid "Bar to hang pliers on"
+msgstr "ペンチを掛けるためのバー"
+
+msgid "SlatwallPliersHolder Settings"
+msgstr "SlatwallPliersHolderの設定"
+
+#. help for parameter angle
+#: boxes/generators/slatwallpliersholder.py
+msgid "bracing angle - less for more bracing"
+msgstr "補強の角度 - 値を小さくすると補強が強くなる"
+
+#. name of box generator
+#: boxes/generators/slatwallslottedholder.py
+msgid "SlatwallSlottedHolder"
+msgstr "SlatwallSlottedHolder"
+
+#. description of SlatwallSlottedHolder
+#: boxes/generators/slatwallslottedholder.py
+msgid "Slat wall tool holder with slots"
+msgstr "スリット付きのスラットウォール用工具ホルダー"
+
+msgid "SlatwallSlottedHolder Settings"
+msgstr "SlatwallSlottedHolderの設定"
+
+#. parameter name
+#: boxes/generators/slatwallslottedholder.py
+msgid "slot_depth"
+msgstr "スリットの深さ"
+
+#. help for parameter slot_depth
+#: boxes/generators/slatwallslottedholder.py
+msgid "depth of slots from the front"
+msgstr "前面からのスリットの深さ"
+
+#. parameter name
+#: boxes/generators/slatwallslottedholder.py
+msgid "additional_depth"
+msgstr "追加の奥行き"
+
+#. help for parameter additional_depth
+#: boxes/generators/slatwallslottedholder.py
+msgid "depth behind the lots"
+msgstr "スリットの後ろの奥行き"
+
+#. parameter name
+#: boxes/generators/slatwallslottedholder.py
+msgid "slot_width"
+msgstr "スリットの幅"
+
+#. help for parameter slot_width
+#: boxes/generators/slatwallslottedholder.py
+msgid "width of slots"
+msgstr "スリットの幅"
+
+#. parameter name
+#: boxes/generators/slatwallslottedholder.py
+msgid "tool_width"
+msgstr "工具の幅"
+
+#. help for parameter tool_width
+#: boxes/generators/slatwallslottedholder.py
+msgid "overall width for the tools"
+msgstr "工具全体の幅"
+
+#. help for parameter radius
+#: boxes/generators/slatwallslottedholder.py
+msgid "radius of the slots at the front"
+msgstr "前面のスリットの半径"
+
+#. parameter name
+#: boxes/generators/slatwallslottedholder.py
+msgid "number"
+msgstr "数"
+
+#. help for parameter number
+#: boxes/generators/slatwallslottedholder.py
+msgid "number of tools/slots"
+msgstr "工具/スリットの数"
+
+#. parameter name
+#: boxes/generators/slatwallslottedholder.py
+msgid "hooks"
+msgstr "フック"
+
+#. help for parameter hooks
+#: boxes/generators/slatwallslottedholder.py
+msgid "amount of hooks / braces"
+msgstr "フック/補強の数"
+
+#. possible choice for hooks
+#: boxes/generators/slatwallslottedholder.py
+msgid "all"
+msgstr "すべて"
+
+#. possible choice for hooks
+#: boxes/generators/slatwallslottedholder.py
+msgid "odds"
+msgstr "奇数番"
+
+#. possible choice for hooks
+#: boxes/generators/slatwallslottedholder.py
+msgid "everythird"
+msgstr "3つおき"
+
+#. name of box generator
+#: boxes/generators/slatwalltypetray.py
+msgid "SlatwallTypeTray"
+msgstr "SlatwallTypeTray"
+
+#. description of SlatwallTypeTray
+#: boxes/generators/slatwalltypetray.py
+msgid "Type tray - allows only continuous walls"
+msgstr "タイプトレイ - 連続した壁のみ対応"
+
+msgid "SlatwallTypeTray Settings"
+msgstr "SlatwallTypeTrayの設定"
+
+#. parameter name
+#: boxes/generators/slatwalltypetray.py
+msgid "back_height"
+msgstr "背面の高さ"
+
+#. help for parameter back_height
+#: boxes/generators/slatwalltypetray.py
+msgid "additional height of the back wall"
+msgstr "背面の壁の追加の高さ"
+
+#. help for parameter radius
+#: boxes/generators/slatwalltypetray.py
+msgid "radius for strengthening walls with the hooks"
+msgstr "フックで壁を補強するための半径"
+
+#. name of box generator
+#: boxes/generators/slatwallwrenchholder.py
+msgid "SlatwallWrenchHolder"
+msgstr "SlatwallWrenchHolder"
+
+#. description of SlatwallWrenchHolder
+#: boxes/generators/slatwallwrenchholder.py
+msgid "Hold a set of wrenches at a slat wall"
+msgstr "スラットウォールにレンチのセットを固定するホルダー"
+
+msgid "SlatwallWrenchHolder Settings"
+msgstr "SlatwallWrenchHolderの設定"
+
+#. help for parameter depth
+#: boxes/generators/slatwallwrenchholder.py
+msgid "depth of the sides"
+msgstr "側面の奥行き"
+
+#. help for parameter number
+#: boxes/generators/slatwallwrenchholder.py
+msgid "number of wrenches"
+msgstr "レンチの数"
+
+#. parameter name
+#: boxes/generators/slatwallwrenchholder.py
+msgid "min_width"
+msgstr "最小幅"
+
+#. help for parameter min_width
+#: boxes/generators/slatwallwrenchholder.py
+msgid "width of smallest wrench"
+msgstr "最小のレンチの幅"
+
+#. parameter name
+#: boxes/generators/slatwallwrenchholder.py
+msgid "max_width"
+msgstr "最大幅"
+
+#. help for parameter max_width
+#: boxes/generators/slatwallwrenchholder.py
+msgid "width of largest wrench"
+msgstr "最大のレンチの幅"
+
+#. parameter name
+#: boxes/generators/slatwallwrenchholder.py
+msgid "min_strength"
+msgstr "最小の太さ"
+
+#. help for parameter min_strength
+#: boxes/generators/slatwallwrenchholder.py
+msgid "strength of smallest wrench"
+msgstr "最小のレンチの太さ"
+
+#. parameter name
+#: boxes/generators/slatwallwrenchholder.py
+msgid "max_strength"
+msgstr "最大の太さ"
+
+#. help for parameter max_strength
+#: boxes/generators/slatwallwrenchholder.py
+msgid "strength of largest wrench"
+msgstr "最大のレンチの太さ"
+
+#. name of box generator
+#: boxes/generators/slotwallchiselholder.py
+msgid "SlatwallChiselHolder"
+msgstr "SlatwallChiselHolder"
+
+#. description of SlatwallChiselHolder
+#: boxes/generators/slotwallchiselholder.py
+msgid "Slat wall tool holder for chisels, files and similar tools"
+msgstr "ノミ、やすりなどの工具用のスラットウォール工具ホルダー"
+
+msgid "SlatwallChiselHolder Settings"
+msgstr "SlatwallChiselHolderの設定"
+
+#. parameter name
+#: boxes/generators/slotwallchiselholder.py
+msgid "tooldiameter"
+msgstr "工具の直径"
+
+#. help for parameter tooldiameter
+#: boxes/generators/slotwallchiselholder.py
+msgid "diameter of the tool including space to grab"
+msgstr "つかむための余裕を含む工具の直径"
+
+#. parameter name
+#: boxes/generators/slotwallchiselholder.py
+msgid "holediameter"
+msgstr "穴の直径"
+
+#. help for parameter holediameter
+#: boxes/generators/slotwallchiselholder.py
+msgid "diameter of the hole for the tool (handle should not fit through)"
+msgstr "工具用の穴の直径(持ち手は通らないこと)"
+
+#. help for parameter radius
+#: boxes/generators/slotwallchiselholder.py
+msgid "radius at the slots"
+msgstr "スリットの半径"
+
+#. name of box generator
+#: boxes/generators/stachel.py
+msgid "Stachel"
+msgstr "Stachel"
+
+#. description of Stachel
+#: boxes/generators/stachel.py
+msgid "Bass Recorder Endpin"
+msgstr "バスリコーダーのエンドピン"
+
+msgid "Stachel Settings"
+msgstr "Stachelの設定"
+
+#. parameter name
+#: boxes/generators/stachel.py
+msgid "flutediameter"
+msgstr "フルートの直径"
+
+#. help for parameter flutediameter
+#: boxes/generators/stachel.py
+msgid "diameter of the flutes bottom in mm"
+msgstr "フルート下端の直径(mm)"
+
+#. parameter name
+#: boxes/generators/stachel.py
+msgid "polediameter"
+msgstr "ポールの直径"
+
+#. help for parameter polediameter
+#: boxes/generators/stachel.py
+msgid "diameter if the pin in mm"
+msgstr "ピンの直径(mm)"
+
+#. parameter name
+#: boxes/generators/stachel.py
+msgid "wall"
+msgstr "壁"
+
+#. help for parameter wall
+#: boxes/generators/stachel.py
+msgid "width of the surrounding wall in mm"
+msgstr "周囲の壁の厚み(mm)"
+
+#. name of box generator
+#: boxes/generators/storagerack.py
+msgid "StorageRack"
+msgstr "StorageRack"
+
+#. description of StorageRack
+#: boxes/generators/storagerack.py
+msgid "StorageRack to store boxes and trays which have their own floor"
+msgstr "専用の床を持つ箱やトレイを収納するラック"
+
+msgid "StorageRack Settings"
+msgstr "StorageRackの設定"
+
+#. help for parameter depth
+#: boxes/generators/storagerack.py
+msgid "depth of the rack"
+msgstr "ラックの奥行き"
+
+#. parameter name
+#: boxes/generators/storagerack.py
+msgid "rail"
+msgstr "レール"
+
+#. name of box generator
+#: boxes/generators/storageshelf.py
+msgid "StorageShelf"
+msgstr "StorageShelf"
+
+#. description of StorageShelf
+#: boxes/generators/storageshelf.py
+msgid "StorageShelf can be used to store Typetray"
+msgstr "TypeTrayの収納に使える収納棚"
+
+#. long description of StorageShelf in markdown
+#: boxes/generators/storageshelf.py
+msgid "This is a simple shelf box."
+msgstr "これはシンプルな棚の箱です。"
+
+msgid "StorageShelf Settings"
+msgstr "StorageShelfの設定"
+
+msgid "Settings for RoundedTriangleEdge"
+msgstr "RoundedTriangleEdgeの設定"
+
+#. help for parameter height
+#: boxes/generators/storageshelf.py
+msgid "height above the wall"
+msgstr "壁より上の高さ"
+
+#. parameter name for RoundedTriangleEdge
+#: boxes/generators/storageshelf.py
+msgid "r_hole"
+msgstr "穴の半径"
+
+#. help for parameter r_hole
+#: boxes/generators/storageshelf.py
+msgid "radius of hole"
+msgstr "穴の半径"
+
+#. help for parameter radius
+#: boxes/generators/storageshelf.py
+msgid "radius of top corner"
+msgstr "上部の角の半径"
+
+#. help for parameter outset
+#: boxes/generators/storageshelf.py
+msgid "extend the triangle along the length of the edge"
+msgstr "三角形を縁の長さ方向に延長する"
+
+#. name of box generator
+#: boxes/generators/trafficlight.py
+msgid "TrafficLight"
+msgstr "TrafficLight"
+
+#. description of TrafficLight
+#: boxes/generators/trafficlight.py
+msgid "Traffic light"
+msgstr "信号機"
+
+#. long description of TrafficLight in markdown
+#: boxes/generators/trafficlight.py
+msgid ""
+"The traffic light was created to visualize the status of a Icinga monitored "
+"system.\n"
+"\n"
+"When turned by 90°, it can be also used to create a bottle holder."
+msgstr "この信号機は、Icingaで監視しているシステムの状態を可視化するために作られました。\n\n90°回転させると、ボトルホルダーとしても使えます。"
+
+msgid "TrafficLight Settings"
+msgstr "TrafficLightの設定"
+
+#. help for parameter depth
+#: boxes/generators/trafficlight.py
+msgid "inner depth not including the shades"
+msgstr "内寸の奥行き(シェードを除く)"
+
+#. parameter name
+#: boxes/generators/trafficlight.py
+msgid "shades"
+msgstr "シェード"
+
+#. help for parameter shades
+#: boxes/generators/trafficlight.py
+msgid "depth of the shaders"
+msgstr "シェードの奥行き"
+
+#. help for parameter n
+#: boxes/generators/trafficlight.py
+msgid "number of lights"
+msgstr "ライトの数"
+
+#. parameter name
+#: boxes/generators/trafficlight.py
+msgid "upright"
+msgstr "縦置き"
+
+#. help for parameter upright
+#: boxes/generators/trafficlight.py
+msgid "stack lights upright (or side by side)"
+msgstr "ライトを縦に積む(または横に並べる)"
+
+#. name of box generator
+#: boxes/generators/trayinsert.py
+msgid "TrayInsert"
+msgstr "TrayInsert"
+
+#. description of TrayInsert
+#: boxes/generators/trayinsert.py
+msgid ""
+"Tray insert without floor and outer walls - allows only continuous walls"
+msgstr "床と外壁のないトレイインサート - 連続した壁のみ対応"
+
+msgid "TrayInsert Settings"
+msgstr "TrayInsertの設定"
+
+#. name of box generator
+#: boxes/generators/traylayout.py
+msgid "TrayLayout"
+msgstr "TrayLayout"
+
+#. description of TrayLayout
+#: boxes/generators/traylayout.py
+msgid "Generate a typetray from a layout file"
+msgstr "レイアウトファイルからタイプトレイを生成する"
+
+msgid "optional arguments"
+msgstr "オプション引数"
+
+#. help for parameter x
+#: boxes/generators/traylayout.py
+msgid "number of compartments side by side"
+msgstr "横に並べる区画の数"
+
+#. help for parameter y
+#: boxes/generators/traylayout.py
+msgid "number of compartments back to front"
+msgstr "奥から手前への区画の数"
+
+#. name of box generator
+#: boxes/generators/traylayout.py
+msgid "TrayLayout2"
+msgstr "TrayLayout2"
+
+msgid "TrayLayout2 Settings"
+msgstr "TrayLayout2の設定"
+
+#. name of box generator
+#: boxes/generators/two_piece.py
+msgid "TwoPiece"
+msgstr "TwoPiece"
+
+#. description of TwoPiece
+#: boxes/generators/two_piece.py
+msgid ""
+"A two piece box where top slips over the bottom half to form \n"
+"       the enclosure.\n"
+"    "
+msgstr "上側が下半分にかぶさって\n       外装を形成する2ピースの箱。\n    "
+
+msgid "TwoPiece Settings"
+msgstr "TwoPieceの設定"
+
+#. help for parameter play
+#: boxes/generators/two_piece.py
+msgid "play between the two parts as multipleof the wall thickness"
+msgstr "2つのパーツ間の遊び(壁の厚みの倍数)"
+
+#. name of box generator
+#: boxes/generators/typetray.py
+msgid "TypeTray"
+msgstr "TypeTray"
+
+msgid "TypeTray Settings"
+msgstr "TypeTrayの設定"
+
+#. parameter name
+#: boxes/generators/typetray.py
+msgid "gripheight"
+msgstr "つかみ穴の高さ"
+
+#. help for parameter gripheight
+#: boxes/generators/typetray.py
+msgid "height of the grip hole in mm"
+msgstr "つかみ穴の高さ(mm)"
+
+#. parameter name
+#: boxes/generators/typetray.py
+msgid "gripwidth"
+msgstr "つかみ穴の幅"
+
+#. help for parameter gripwidth
+#: boxes/generators/typetray.py
+msgid "width of th grip hole in mm (zero for no hole)"
+msgstr "つかみ穴の幅(mm)(穴なしの場合は0)"
+
+#. name of box generator
+#: boxes/generators/ubox.py
+msgid "UBox"
+msgstr "UBox"
+
+#. description of UBox
+#: boxes/generators/ubox.py
+msgid "Box various options for different stypes and lids"
+msgstr "さまざまなスタイルや蓋に対応した箱"
+
+msgid "UBox Settings"
+msgstr "UBoxの設定"
+
+#. help for parameter radius
+#: boxes/generators/ubox.py
+msgid "radius of bottom corners"
+msgstr "底部の角の半径"
+
+#. help for parameter lid
+#: boxes/generators/ubox.py
+msgid "additional lid"
+msgstr "追加の蓋"
+
+#. possible choice for lid
+#: boxes/generators/ubox.py
+msgid "default (none)"
+msgstr "既定(なし)"
+
+#. possible choice for lid
+#: boxes/generators/ubox.py
+msgid "chest"
+msgstr "チェスト型"
+
+#. possible choice for lid
+#: boxes/generators/ubox.py
+msgid "flat"
+msgstr "フラット"
+
+#. name of box generator
+#: boxes/generators/unevenheightbox.py
+msgid "UnevenHeightBox"
+msgstr "UnevenHeightBox"
+
+#. description of UnevenHeightBox
+#: boxes/generators/unevenheightbox.py
+msgid "Box with different height in each corner"
+msgstr "角ごとに高さが異なる箱"
+
+msgid "UnevenHeightBox Settings"
+msgstr "UnevenHeightBoxの設定"
+
+#. parameter name
+#: boxes/generators/unevenheightbox.py
+msgid "height0"
+msgstr "高さ0"
+
+#. help for parameter height0
+#: boxes/generators/unevenheightbox.py
+msgid "height of the front left corner in mm"
+msgstr "前面左の角の高さ(mm)"
+
+#. parameter name
+#: boxes/generators/unevenheightbox.py
+msgid "height1"
+msgstr "高さ1"
+
+#. help for parameter height1
+#: boxes/generators/unevenheightbox.py
+msgid "height of the front right corner in mm"
+msgstr "前面右の角の高さ(mm)"
+
+#. parameter name
+#: boxes/generators/unevenheightbox.py
+msgid "height2"
+msgstr "高さ2"
+
+#. help for parameter height2
+#: boxes/generators/unevenheightbox.py
+msgid "height of the right back corner in mm"
+msgstr "右奥の角の高さ(mm)"
+
+#. parameter name
+#: boxes/generators/unevenheightbox.py
+msgid "height3"
+msgstr "高さ3"
+
+#. help for parameter height3
+#: boxes/generators/unevenheightbox.py
+msgid "height of the left back corner in mm"
+msgstr "左奥の角の高さ(mm)"
+
+#. help for parameter lid
+#: boxes/generators/unevenheightbox.py
+msgid "add a lid (works best with high corners opposing each other)"
+msgstr "蓋を追加する(高い角が向かい合っている場合に最適)"
+
+#. name of box generator
+#: boxes/generators/universalbox.py
+msgid "UniversalBox"
+msgstr "UniversalBox"
+
+#. description of UniversalBox
+#: boxes/generators/universalbox.py
+msgid "Box with various options for different styles and lids"
+msgstr "さまざまなスタイルや蓋に対応できる箱"
+
+msgid "UniversalBox Settings"
+msgstr "UniversalBoxの設定"
+
+#. help for parameter lid
+#: boxes/generators/universalbox.py
+msgid "additional lid (for straight top_edge only)"
+msgstr "追加の蓋(top_edgeが直線の場合のみ)"
+
+#. name of box generator
+#: boxes/generators/wavyknob.py
+msgid "WavyKnob"
+msgstr "WavyKnob"
+
+msgid "WavyKnob Settings"
+msgstr "WavyKnobの設定"
+
+#. parameter name
+#: boxes/generators/wavyknob.py
+msgid "serrationangle"
+msgstr "ギザギザの角度"
+
+#. help for parameter serrationangle
+#: boxes/generators/wavyknob.py
+msgid "higher values for deeper serrations (degrees)"
+msgstr "値を大きくするとギザギザが深くなる(度)"
+
+#. name of box generator
+#: boxes/generators/winerack.py
+msgid "WineRack"
+msgstr "WineRack"
+
+#. description of WineRack
+#: boxes/generators/winerack.py
+msgid "Honey Comb Style Wine Rack"
+msgstr "ハニカム(蜂の巣)型のワインラック"
+
+msgid "WineRack Settings"
+msgstr "WineRackの設定"
+
+#. help for parameter radius
+#: boxes/generators/winerack.py
+msgid "Radius of comb"
+msgstr "ハニカムの半径"
+
+#. parameter name
+#: boxes/generators/winerack.py
+msgid "walls"
+msgstr "壁"
+
+#. help for parameter walls
+#: boxes/generators/winerack.py
+msgid "which of the honey comb walls to add"
+msgstr "追加するハニカムの壁を選択"
+
+#. possible choice for walls
+#: boxes/generators/winerack.py
+msgid "minimal"
+msgstr "最小限"
+
+#. possible choice for walls
+#: boxes/generators/winerack.py
+msgid "no_verticals"
+msgstr "縦なし"
+
+#: scripts/boxesserver:219
+#, python-format
+msgid "Boxes - %s"
+msgstr "Boxes - %s"
+
+#: scripts/boxesserver:258
+msgid "Generate"
+msgstr "生成"
+
+#: scripts/boxesserver:288 scripts/boxesserver:308
+msgid "Boxes.py"
+msgstr "Boxes.py"
+
+#: scripts/boxesserver:310
+msgid "Create boxes and more with a laser cutter!"
+msgstr "レーザーカッターで箱などを作ろう!"
+
+#: scripts/boxesserver:313
+msgid ""
+"\n"
+"        <a href=\"https://hackaday.io/project/10649-boxespy\">Boxes.py</a> "
+"is an <a href=\"https://www.gnu.org/licenses/gpl-3.0.en.html\">Open Source</"
+"a> box generator written in <a href=\"https://www.python.org/\">Python</a>. "
+"It features both finished parametrized generators as well as a Python API "
+"for writing your own. It features finger and (flat) dovetail joints, flex "
+"cuts, holes and slots for screws, hinges, gears, pulleys and much more."
+msgstr "\n        <a href=\"https://hackaday.io/project/10649-boxespy\">Boxes.py</a>は、<a href=\"https://www.gnu.org/licenses/gpl-3.0.en.html\">オープンソース</a>の、<a href=\"https://www.python.org/\">Python</a>で書かれた箱ジェネレーターです。パラメーター化された完成済みのジェネレーターに加えて、独自のジェネレーターを書くためのPython APIも備えています。フィンガージョイントと(平面の)あり継ぎ、フレックスカット、ネジ用の穴やスロット、ヒンジ、ギア、プーリーなど、さまざまな機能を備えています。"
+
+#: scripts/boxesserver:366
+msgid "Get Source at GitHub"
+msgstr "GitHubでソースを入手"
+
+#: scripts/boxesserver:367
+msgid "Documentation and API Description"
+msgstr "ドキュメントとAPIの説明"
+
+#: scripts/boxesserver:368
+msgid "Hackaday.io Project Page"
+msgstr "Hackaday.ioのプロジェクトページ"
+
+#: scripts/boxesserver:377
+#, python-format
+msgid "Error generating %s"
+msgstr "%sの生成中にエラーが発生しました"
+
+#: scripts/boxesserver:382
+msgid "An error occurred!"
+msgstr "エラーが発生しました!"
